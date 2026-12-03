@@ -2,7 +2,7 @@
 
 <!-- LEETCODE-STATS:START -->
 
-**Solve Problem: 44**
+**Solve Problem: 45**
 
 ### By topic
 
@@ -21,11 +21,16 @@
 | Prefix & Suffix Aggregates | 2 |
 | Sets & Maps | 2 |
 | Backtracking | 1 |
+| Breadth-First Search | 1 |
 | Data Structure Design | 1 |
+| Depth-First Search | 1 |
+| Directed Acyclic Graph | 1 |
 | Fenwick Tree | 1 |
+| Graph Theory | 1 |
 | Intervals | 1 |
 | Monotonic Stack | 1 |
 | Sorting | 1 |
+| Topological Sort | 1 |
 | Tree Traversal | 1 |
 
 ### Solutions
@@ -49,6 +54,7 @@
 | 981 | [Time Based Key Value Store](https://leetcode.com/problems/time-based-key-value-store/) | Binary Search | [Code](./981.time-based-key-value-store.cpp) |
 | 994 | [Rotting Oranges](https://leetcode.com/problems/rotting-oranges/) | Graph Traversal | [Code](./994.rotting-oranges.cpp) |
 | 1202 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | Union-Find | [Code](./1202.smallest-string-with-swaps.cpp) |
+| 1203 | [Sort Items By Groups Respecting Dependencies](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) | Breadth-First Search, Depth-First Search, Directed Acyclic Graph, Graph Theory, Topological Sort | [Code](./1203.sort-items-by-groups-respecting-dependencies.cpp) |
 | 1352 | [Product Of The Last K Numbers](https://leetcode.com/problems/product-of-the-last-k-numbers/) | Prefix & Suffix Aggregates | [Code](./1352.product-of-the-last-k-numbers.cpp) |
 | 1357 | [Apply Discount Every N Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | Simulation | [Code](./1357.apply-discount-every-n-orders.cpp) |
 | 1524 | [Number Of Sub Arrays With Odd Sum](https://leetcode.com/problems/number-of-sub-arrays-with-odd-sum/) | Dynamic Programming | [Code](./1524.number-of-sub-arrays-with-odd-sum.cpp) |

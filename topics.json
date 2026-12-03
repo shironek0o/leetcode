@@ -42,5 +42,12 @@
     "4125": "Sets & Maps",
     "4126": "Math",
     "4127": "Dynamic Programming",
-    "4128": "Fenwick Tree"
+    "4128": "Fenwick Tree",
+    "1203": [
+        "Breadth-First Search",
+        "Depth-First Search",
+        "Directed Acyclic Graph",
+        "Graph Theory",
+        "Topological Sort"
+    ]
 }
