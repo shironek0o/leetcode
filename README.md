@@ -2,7 +2,9 @@
 
 Add solution files to the repository root using `<id>.<slug>.<extension>`, for example `1.two-sum.cpp`. GitHub Actions updates this README and the run summary when changes are pushed to the default branch. Supported extensions are `.cpp`, `.py`, and `.java`.
 
-Each problem counts once under the primary technique used in its solution. To assign a topic, add an entry such as `"1": "Sets & Maps"` to [topics.json](topics.json). Problems without a topic appear under **Uncategorized**.
+New problems get their topics from LeetCode. The workflow saves the tags in [topics.json](topics.json), where you can also assign a topic manually with an entry such as `"1": "Sets & Maps"`. If the lookup fails, the problem appears under **Uncategorized** and the workflow retries on a later run.
+
+The total counts each problem once. A problem with several tags counts once under each of its topics.
 
 ## Problem Stats
 
@@ -42,7 +44,7 @@ Each problem counts once under the primary technique used in its solution. To as
 
 ### Solutions
 
-| # | Problem | Topic | Solutions |
+| # | Problem | Topics | Solutions |
 | ---: | --- | --- | --- |
 | 4 | [Median Of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | Binary Search | [C++](./4.median-of-two-sorted-arrays.cpp) |
 | 6 | [Zigzag Conversion](https://leetcode.com/problems/zigzag-conversion/) | Strings | [C++](./6.zigzag-conversion.cpp) |
