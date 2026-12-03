@@ -9,8 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 START = "<!-- LEETCODE-STATS:START -->"
 END = "<!-- LEETCODE-STATS:END -->"
-FILENAME = re.compile(r"(\d+)\.([a-z0-9]+(?:-[a-z0-9]+)*)\.[a-z]+", re.ASCII)
-LANGUAGES = {".cpp": "C++", ".py": "Python", ".java": "Java"}
+FILENAME = re.compile(r"(\d+)\.([a-z0-9]+(?:-[a-z0-9]+)*)\.cpp", re.ASCII)
 
 
 def fetch_topics(number, slug):
@@ -56,26 +55,20 @@ def fetch_topics(number, slug):
 
 def main():
     solutions = {}
-    languages = Counter()
-
     for path in sorted(ROOT.iterdir()):
         match = FILENAME.fullmatch(path.name)
-        language = LANGUAGES.get(path.suffix)
-        if not (match and language and path.is_file()):
-            continue
-
-        number, slug = match.groups()
-        solutions.setdefault(int(number), []).append((slug, language, path.name))
-        languages[language] += 1
+        if match and path.is_file():
+            number, slug = match.groups()
+            solutions.setdefault(int(number), (slug, path.name))
 
     catalog_path = ROOT / "topics.json"
     topic_catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
     original_topic_count = len(topic_catalog)
     problem_topics = {}
-    for number, entries in sorted(solutions.items()):
+    for number, (slug, _) in sorted(solutions.items()):
         key = str(number)
         if key not in topic_catalog:
-            tags = fetch_topics(number, entries[0][0])
+            tags = fetch_topics(number, slug)
             if tags:
                 topic_catalog[key] = tags
 
@@ -87,7 +80,7 @@ def main():
     )
 
     summary = [
-        f"**{len(solutions)} problems** · **{languages.total()} solution files**",
+        f"**Solve Problem: {len(solutions)}**",
         "",
         "### By topic",
         "",
@@ -98,27 +91,13 @@ def main():
         topic_counts.items(), key=lambda item: (-item[1], item[0])
     ):
         summary.append(f"| {topic} | {count} |")
-    summary.extend(
-        [
-            "",
-            "### By language",
-            "",
-            "| Language | Solution files |",
-            "| --- | ---: |",
-        ]
-    )
-    summary.extend(
-        f"| {language} | {count} |" for language, count in sorted(languages.items())
-    )
 
-    rows = ["| # | Problem | Topics | Solutions |", "| ---: | --- | --- | --- |"]
-    for number, entries in sorted(solutions.items()):
-        slug = entries[0][0]
+    rows = ["| # | Problem | Topics | Solution |", "| ---: | --- | --- | --- |"]
+    for number, (slug, name) in sorted(solutions.items()):
         title = slug.replace("-", " ").title()
         problem = f"[{title}](https://leetcode.com/problems/{slug}/)"
-        links = ", ".join(f"[{language}](./{name})" for _, language, name in entries)
         topics = ", ".join(problem_topics[number])
-        rows.append(f"| {number} | {problem} | {topics} | {links} |")
+        rows.append(f"| {number} | {problem} | {topics} | [Code](./{name}) |")
 
     readme = ROOT / "README.md"
     original = readme.read_text(encoding="utf-8")
