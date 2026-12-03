@@ -1,7 +1,5 @@
 # LeetCode Solutions
 
-## Problem Stats
-
 <!-- LEETCODE-STATS:START -->
 
 **Solve Problem: 44**
