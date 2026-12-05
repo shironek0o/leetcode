@@ -2,7 +2,7 @@
 
 <!-- LEETCODE-STATS:START -->
 
-**Solve Problem: 45**
+**Solve Problem: 46**
 
 ### By topic
 
@@ -30,8 +30,10 @@
 | Intervals | 1 |
 | Monotonic Stack | 1 |
 | Sorting | 1 |
+| String | 1 |
 | Topological Sort | 1 |
 | Tree Traversal | 1 |
+| Two Pointers | 1 |
 
 ### Solutions
 
@@ -69,6 +71,7 @@
 | 3360 | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | Simulation | [Code](./3360.stone-removal-game.cpp) |
 | 3364 | [Minimum Positive Sum Subarray](https://leetcode.com/problems/minimum-positive-sum-subarray/) | Sliding Window & Two Pointers | [Code](./3364.minimum-positive-sum-subarray.cpp) |
 | 3411 | [Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | Sliding Window & Two Pointers | [Code](./3411.maximum-subarray-with-equal-products.cpp) |
+| 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | String, Two Pointers | [Code](./3884.first-matching-character-from-both-ends.cpp) |
 | 3934 | [Smallest Unique Subarray](https://leetcode.com/problems/smallest-unique-subarray/) | Binary Search | [Code](./3934.smallest-unique-subarray.cpp) |
 | 3946 | [Maximum Number Of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | Dynamic Programming | [Code](./3946.maximum-number-of-items-from-sale-i.cpp) |
 | 3947 | [Maximum Number Of Items From Sale Ii](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | Greedy | [Code](./3947.maximum-number-of-items-from-sale-ii.cpp) |
