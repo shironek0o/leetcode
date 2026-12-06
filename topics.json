@@ -53,5 +53,40 @@
     "3884": [
         "String",
         "Two Pointers"
+    ],
+    "36": [
+        "Array",
+        "Hash Table",
+        "Matrix"
+    ],
+    "49": [
+        "Array",
+        "Hash Table",
+        "Sorting",
+        "String"
+    ],
+    "128": [
+        "Array",
+        "Hash Table",
+        "Union-Find"
+    ],
+    "238": [
+        "Array",
+        "Prefix Sum"
+    ],
+    "347": [
+        "Array",
+        "Bucket Sort",
+        "Counting",
+        "Divide and Conquer",
+        "Hash Table",
+        "Heap (Priority Queue)",
+        "Quickselect",
+        "Sorting"
+    ],
+    "3561": [
+        "Simulation",
+        "Stack",
+        "String"
     ]
 }
