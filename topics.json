@@ -88,5 +88,13 @@
         "Simulation",
         "Stack",
         "String"
+    ],
+    "2097": [
+        "Array",
+        "Depth-First Search",
+        "Eulerian Circuit",
+        "Eulerian Path",
+        "Graph Theory",
+        "Semi-Eulerian Graph"
     ]
 }
