@@ -2,7 +2,7 @@
 
 <!-- LEETCODE-STATS:START -->
 
-**Solve Problem: 46**
+**Solve Problem: 52**
 
 ### By topic
 
@@ -10,10 +10,14 @@
 | --- | ---: |
 | Dynamic Programming | 6 |
 | Strings | 6 |
-| Simulation | 4 |
+| Array | 5 |
+| Simulation | 5 |
+| Hash Table | 4 |
+| Union-Find | 4 |
 | Binary Search | 3 |
 | Sliding Window & Two Pointers | 3 |
-| Union-Find | 3 |
+| Sorting | 3 |
+| String | 3 |
 | Arrays | 2 |
 | Graph Traversal | 2 |
 | Greedy | 2 |
@@ -22,15 +26,21 @@
 | Sets & Maps | 2 |
 | Backtracking | 1 |
 | Breadth-First Search | 1 |
+| Bucket Sort | 1 |
+| Counting | 1 |
 | Data Structure Design | 1 |
 | Depth-First Search | 1 |
 | Directed Acyclic Graph | 1 |
+| Divide and Conquer | 1 |
 | Fenwick Tree | 1 |
 | Graph Theory | 1 |
+| Heap (Priority Queue) | 1 |
 | Intervals | 1 |
+| Matrix | 1 |
 | Monotonic Stack | 1 |
-| Sorting | 1 |
-| String | 1 |
+| Prefix Sum | 1 |
+| Quickselect | 1 |
+| Stack | 1 |
 | Topological Sort | 1 |
 | Tree Traversal | 1 |
 | Two Pointers | 1 |
@@ -44,14 +54,19 @@
 | 8 | [String To Integer Atoi](https://leetcode.com/problems/string-to-integer-atoi/) | Strings | [Code](./8.string-to-integer-atoi.cpp) |
 | 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Strings | [Code](./9.palindrome-number.cpp) |
 | 22 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Backtracking | [Code](./22.generate-parentheses.cpp) |
+| 36 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | Array, Hash Table, Matrix | [Code](./36.valid-sudoku.cpp) |
+| 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Array, Hash Table, Sorting, String | [Code](./49.group-anagrams.cpp) |
 | 56 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) | Intervals | [Code](./56.merge-intervals.cpp) |
 | 84 | [Largest Rectangle In Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) | Monotonic Stack | [Code](./84.largest-rectangle-in-histogram.cpp) |
 | 121 | [Best Time To Buy And Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Prefix & Suffix Aggregates | [Code](./121.best-time-to-buy-and-sell-stock.cpp) |
+| 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Array, Hash Table, Union-Find | [Code](./128.longest-consecutive-sequence.cpp) |
 | 146 | [Lru Cache](https://leetcode.com/problems/lru-cache/) | Data Structure Design | [Code](./146.lru-cache.cpp) |
 | 198 | [House Robber](https://leetcode.com/problems/house-robber/) | Dynamic Programming | [Code](./198.house-robber.cpp) |
 | 200 | [Number Of Islands](https://leetcode.com/problems/number-of-islands/) | Union-Find | [Code](./200.number-of-islands.cpp) |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Sets & Maps | [Code](./217.contains-duplicate.cpp) |
+| 238 | [Product Of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Array, Prefix Sum | [Code](./238.product-of-array-except-self.cpp) |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Strings | [Code](./242.valid-anagram.cpp) |
+| 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Array, Bucket Sort, Counting, Divide and Conquer, Hash Table, Heap (Priority Queue), Quickselect, Sorting | [Code](./347.top-k-frequent-elements.cpp) |
 | 647 | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | Sliding Window & Two Pointers | [Code](./647.palindromic-substrings.cpp) |
 | 981 | [Time Based Key Value Store](https://leetcode.com/problems/time-based-key-value-store/) | Binary Search | [Code](./981.time-based-key-value-store.cpp) |
 | 994 | [Rotting Oranges](https://leetcode.com/problems/rotting-oranges/) | Graph Traversal | [Code](./994.rotting-oranges.cpp) |
@@ -71,6 +86,7 @@
 | 3360 | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | Simulation | [Code](./3360.stone-removal-game.cpp) |
 | 3364 | [Minimum Positive Sum Subarray](https://leetcode.com/problems/minimum-positive-sum-subarray/) | Sliding Window & Two Pointers | [Code](./3364.minimum-positive-sum-subarray.cpp) |
 | 3411 | [Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | Sliding Window & Two Pointers | [Code](./3411.maximum-subarray-with-equal-products.cpp) |
+| 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Simulation, Stack, String | [Code](./3561.resulting-string-after-adjacent-removals.cpp) |
 | 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | String, Two Pointers | [Code](./3884.first-matching-character-from-both-ends.cpp) |
 | 3934 | [Smallest Unique Subarray](https://leetcode.com/problems/smallest-unique-subarray/) | Binary Search | [Code](./3934.smallest-unique-subarray.cpp) |
 | 3946 | [Maximum Number Of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | Dynamic Programming | [Code](./3946.maximum-number-of-items-from-sale-i.cpp) |
