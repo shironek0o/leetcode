@@ -2,15 +2,15 @@
 
 <!-- LEETCODE-STATS:START -->
 
-**Solve Problem: 52**
+**Solve Problem: 53**
 
 ### By topic
 
 | Topic | Problems |
 | --- | ---: |
+| Array | 6 |
 | Dynamic Programming | 6 |
 | Strings | 6 |
-| Array | 5 |
 | Simulation | 5 |
 | Hash Table | 4 |
 | Union-Find | 4 |
@@ -19,6 +19,8 @@
 | Sorting | 3 |
 | String | 3 |
 | Arrays | 2 |
+| Depth-First Search | 2 |
+| Graph Theory | 2 |
 | Graph Traversal | 2 |
 | Greedy | 2 |
 | Math | 2 |
@@ -29,17 +31,18 @@
 | Bucket Sort | 1 |
 | Counting | 1 |
 | Data Structure Design | 1 |
-| Depth-First Search | 1 |
 | Directed Acyclic Graph | 1 |
 | Divide and Conquer | 1 |
+| Eulerian Circuit | 1 |
+| Eulerian Path | 1 |
 | Fenwick Tree | 1 |
-| Graph Theory | 1 |
 | Heap (Priority Queue) | 1 |
 | Intervals | 1 |
 | Matrix | 1 |
 | Monotonic Stack | 1 |
 | Prefix Sum | 1 |
 | Quickselect | 1 |
+| Semi-Eulerian Graph | 1 |
 | Stack | 1 |
 | Topological Sort | 1 |
 | Tree Traversal | 1 |
@@ -76,6 +79,7 @@
 | 1357 | [Apply Discount Every N Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | Simulation | [Code](./1357.apply-discount-every-n-orders.cpp) |
 | 1524 | [Number Of Sub Arrays With Odd Sum](https://leetcode.com/problems/number-of-sub-arrays-with-odd-sum/) | Dynamic Programming | [Code](./1524.number-of-sub-arrays-with-odd-sum.cpp) |
 | 2076 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | Union-Find | [Code](./2076.process-restricted-friend-requests.cpp) |
+| 2097 | [Valid Arrangement Of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | Array, Depth-First Search, Eulerian Circuit, Eulerian Path, Graph Theory, Semi-Eulerian Graph | [Code](./2097.valid-arrangement-of-pairs.cpp) |
 | 2124 | [Check If All As Appears Before All Bs](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) | Strings | [Code](./2124.check-if-all-as-appears-before-all-bs.cpp) |
 | 2243 | [Calculate Digit Sum Of A String](https://leetcode.com/problems/calculate-digit-sum-of-a-string/) | Simulation | [Code](./2243.calculate-digit-sum-of-a-string.cpp) |
 | 2567 | [Minimum Score By Changing Two Elements](https://leetcode.com/problems/minimum-score-by-changing-two-elements/) | Sorting | [Code](./2567.minimum-score-by-changing-two-elements.cpp) |
