@@ -96,5 +96,10 @@
         "Eulerian Path",
         "Graph Theory",
         "Semi-Eulerian Graph"
+    ],
+    "2086": [
+        "Dynamic Programming",
+        "Greedy",
+        "String"
     ]
 }
