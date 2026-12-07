@@ -2,27 +2,27 @@
 
 <!-- LEETCODE-STATS:START -->
 
-**Solve Problem: 53**
+**Solve Problem: 54**
 
 ### By topic
 
 | Topic | Problems |
 | --- | ---: |
+| Dynamic Programming | 7 |
 | Array | 6 |
-| Dynamic Programming | 6 |
 | Strings | 6 |
 | Simulation | 5 |
 | Hash Table | 4 |
+| String | 4 |
 | Union-Find | 4 |
 | Binary Search | 3 |
+| Greedy | 3 |
 | Sliding Window & Two Pointers | 3 |
 | Sorting | 3 |
-| String | 3 |
 | Arrays | 2 |
 | Depth-First Search | 2 |
 | Graph Theory | 2 |
 | Graph Traversal | 2 |
-| Greedy | 2 |
 | Math | 2 |
 | Prefix & Suffix Aggregates | 2 |
 | Sets & Maps | 2 |
@@ -79,6 +79,7 @@
 | 1357 | [Apply Discount Every N Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | Simulation | [Code](./1357.apply-discount-every-n-orders.cpp) |
 | 1524 | [Number Of Sub Arrays With Odd Sum](https://leetcode.com/problems/number-of-sub-arrays-with-odd-sum/) | Dynamic Programming | [Code](./1524.number-of-sub-arrays-with-odd-sum.cpp) |
 | 2076 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | Union-Find | [Code](./2076.process-restricted-friend-requests.cpp) |
+| 2086 | [Minimum Number Of Food Buckets To Feed The Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Dynamic Programming, Greedy, String | [Code](./2086.minimum-number-of-food-buckets-to-feed-the-hamsters.cpp) |
 | 2097 | [Valid Arrangement Of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | Array, Depth-First Search, Eulerian Circuit, Eulerian Path, Graph Theory, Semi-Eulerian Graph | [Code](./2097.valid-arrangement-of-pairs.cpp) |
 | 2124 | [Check If All As Appears Before All Bs](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) | Strings | [Code](./2124.check-if-all-as-appears-before-all-bs.cpp) |
 | 2243 | [Calculate Digit Sum Of A String](https://leetcode.com/problems/calculate-digit-sum-of-a-string/) | Simulation | [Code](./2243.calculate-digit-sum-of-a-string.cpp) |
