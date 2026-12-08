@@ -101,5 +101,9 @@
         "Dynamic Programming",
         "Greedy",
         "String"
+    ],
+    "2256": [
+        "Array",
+        "Prefix Sum"
     ]
 }
