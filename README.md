@@ -2,14 +2,14 @@
 
 <!-- LEETCODE-STATS:START -->
 
-**Solve Problem: 54**
+**Solve Problem: 55**
 
 ### By topic
 
 | Topic | Problems |
 | --- | ---: |
+| Array | 7 |
 | Dynamic Programming | 7 |
-| Array | 6 |
 | Strings | 6 |
 | Simulation | 5 |
 | Hash Table | 4 |
@@ -25,6 +25,7 @@
 | Graph Traversal | 2 |
 | Math | 2 |
 | Prefix & Suffix Aggregates | 2 |
+| Prefix Sum | 2 |
 | Sets & Maps | 2 |
 | Backtracking | 1 |
 | Breadth-First Search | 1 |
@@ -40,7 +41,6 @@
 | Intervals | 1 |
 | Matrix | 1 |
 | Monotonic Stack | 1 |
-| Prefix Sum | 1 |
 | Quickselect | 1 |
 | Semi-Eulerian Graph | 1 |
 | Stack | 1 |
@@ -83,6 +83,7 @@
 | 2097 | [Valid Arrangement Of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | Array, Depth-First Search, Eulerian Circuit, Eulerian Path, Graph Theory, Semi-Eulerian Graph | [Code](./2097.valid-arrangement-of-pairs.cpp) |
 | 2124 | [Check If All As Appears Before All Bs](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) | Strings | [Code](./2124.check-if-all-as-appears-before-all-bs.cpp) |
 | 2243 | [Calculate Digit Sum Of A String](https://leetcode.com/problems/calculate-digit-sum-of-a-string/) | Simulation | [Code](./2243.calculate-digit-sum-of-a-string.cpp) |
+| 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | Array, Prefix Sum | [Code](./2256.minimum-average-difference.cpp) |
 | 2567 | [Minimum Score By Changing Two Elements](https://leetcode.com/problems/minimum-score-by-changing-two-elements/) | Sorting | [Code](./2567.minimum-score-by-changing-two-elements.cpp) |
 | 2911 | [Minimum Changes To Make K Semi Palindromes](https://leetcode.com/problems/minimum-changes-to-make-k-semi-palindromes/) | Dynamic Programming | [Code](./2911.minimum-changes-to-make-k-semi-palindromes.cpp) |
 | 2914 | [Minimum Number Of Changes To Make Binary String Beautiful](https://leetcode.com/problems/minimum-number-of-changes-to-make-binary-string-beautiful/) | Strings | [Code](./2914.minimum-number-of-changes-to-make-binary-string-beautiful.cpp) |
