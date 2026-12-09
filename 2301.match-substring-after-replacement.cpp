@@ -11,8 +11,8 @@ class Solution {
     bool matchReplacement(string s, string sub, vector<vector<char>> &mappings) {
         int n = s.size(), m = sub.size();
 
-        bool can[256][256] {};
-        for (int i = 0; i < 256; i++) {
+        bool can[128][128] {};
+        for (int i = 0; i < 128; i++) {
             can[i][i] = true;
         }
         for (auto &mapping : mappings) {
