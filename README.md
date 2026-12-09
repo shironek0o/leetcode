@@ -2,18 +2,18 @@
 
 <!-- LEETCODE-STATS:START -->
 
-**Solve Problem: 55**
+**Solve Problem: 56**
 
 ### By topic
 
 | Topic | Problems |
 | --- | ---: |
-| Array | 7 |
+| Array | 8 |
 | Dynamic Programming | 7 |
 | Strings | 6 |
+| Hash Table | 5 |
 | Simulation | 5 |
-| Hash Table | 4 |
-| String | 4 |
+| String | 5 |
 | Union-Find | 4 |
 | Binary Search | 3 |
 | Greedy | 3 |
@@ -44,6 +44,7 @@
 | Quickselect | 1 |
 | Semi-Eulerian Graph | 1 |
 | Stack | 1 |
+| String Matching | 1 |
 | Topological Sort | 1 |
 | Tree Traversal | 1 |
 | Two Pointers | 1 |
@@ -84,6 +85,7 @@
 | 2124 | [Check If All As Appears Before All Bs](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) | Strings | [Code](./2124.check-if-all-as-appears-before-all-bs.cpp) |
 | 2243 | [Calculate Digit Sum Of A String](https://leetcode.com/problems/calculate-digit-sum-of-a-string/) | Simulation | [Code](./2243.calculate-digit-sum-of-a-string.cpp) |
 | 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | Array, Prefix Sum | [Code](./2256.minimum-average-difference.cpp) |
+| 2301 | [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | Array, Hash Table, String, String Matching | [Code](./2301.match-substring-after-replacement.cpp) |
 | 2567 | [Minimum Score By Changing Two Elements](https://leetcode.com/problems/minimum-score-by-changing-two-elements/) | Sorting | [Code](./2567.minimum-score-by-changing-two-elements.cpp) |
 | 2911 | [Minimum Changes To Make K Semi Palindromes](https://leetcode.com/problems/minimum-changes-to-make-k-semi-palindromes/) | Dynamic Programming | [Code](./2911.minimum-changes-to-make-k-semi-palindromes.cpp) |
 | 2914 | [Minimum Number Of Changes To Make Binary String Beautiful](https://leetcode.com/problems/minimum-number-of-changes-to-make-binary-string-beautiful/) | Strings | [Code](./2914.minimum-number-of-changes-to-make-binary-string-beautiful.cpp) |
