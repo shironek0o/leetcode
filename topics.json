@@ -105,5 +105,11 @@
     "2256": [
         "Array",
         "Prefix Sum"
+    ],
+    "2301": [
+        "Array",
+        "Hash Table",
+        "String",
+        "String Matching"
     ]
 }
