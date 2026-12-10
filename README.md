@@ -2,18 +2,18 @@
 
 <!-- LEETCODE-STATS:START -->
 
-**Solve Problem: 56**
+**Solve Problem: 58**
 
 ### By topic
 
 | Topic | Problems |
 | --- | ---: |
-| Array | 8 |
-| Dynamic Programming | 7 |
+| Array | 9 |
+| Dynamic Programming | 8 |
+| Hash Table | 6 |
+| Simulation | 6 |
+| String | 6 |
 | Strings | 6 |
-| Hash Table | 5 |
-| Simulation | 5 |
-| String | 5 |
 | Union-Find | 4 |
 | Binary Search | 3 |
 | Greedy | 3 |
@@ -42,6 +42,7 @@
 | Matrix | 1 |
 | Monotonic Stack | 1 |
 | Quickselect | 1 |
+| Recursion | 1 |
 | Semi-Eulerian Graph | 1 |
 | Stack | 1 |
 | String Matching | 1 |
@@ -57,6 +58,7 @@
 | 6 | [Zigzag Conversion](https://leetcode.com/problems/zigzag-conversion/) | Strings | [Code](./6.zigzag-conversion.cpp) |
 | 8 | [String To Integer Atoi](https://leetcode.com/problems/string-to-integer-atoi/) | Strings | [Code](./8.string-to-integer-atoi.cpp) |
 | 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Strings | [Code](./9.palindrome-number.cpp) |
+| 10 | [Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | Dynamic Programming, Recursion, String | [Code](./10.regular-expression-matching.cpp) |
 | 22 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Backtracking | [Code](./22.generate-parentheses.cpp) |
 | 36 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | Array, Hash Table, Matrix | [Code](./36.valid-sudoku.cpp) |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Array, Hash Table, Sorting, String | [Code](./49.group-anagrams.cpp) |
@@ -85,6 +87,7 @@
 | 2124 | [Check If All As Appears Before All Bs](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) | Strings | [Code](./2124.check-if-all-as-appears-before-all-bs.cpp) |
 | 2243 | [Calculate Digit Sum Of A String](https://leetcode.com/problems/calculate-digit-sum-of-a-string/) | Simulation | [Code](./2243.calculate-digit-sum-of-a-string.cpp) |
 | 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | Array, Prefix Sum | [Code](./2256.minimum-average-difference.cpp) |
+| 2295 | [Replace Elements In An Array](https://leetcode.com/problems/replace-elements-in-an-array/) | Array, Hash Table, Simulation | [Code](./2295.replace-elements-in-an-array.cpp) |
 | 2301 | [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | Array, Hash Table, String, String Matching | [Code](./2301.match-substring-after-replacement.cpp) |
 | 2567 | [Minimum Score By Changing Two Elements](https://leetcode.com/problems/minimum-score-by-changing-two-elements/) | Sorting | [Code](./2567.minimum-score-by-changing-two-elements.cpp) |
 | 2911 | [Minimum Changes To Make K Semi Palindromes](https://leetcode.com/problems/minimum-changes-to-make-k-semi-palindromes/) | Dynamic Programming | [Code](./2911.minimum-changes-to-make-k-semi-palindromes.cpp) |

@@ -111,5 +111,15 @@
         "Hash Table",
         "String",
         "String Matching"
+    ],
+    "10": [
+        "Dynamic Programming",
+        "Recursion",
+        "String"
+    ],
+    "2295": [
+        "Array",
+        "Hash Table",
+        "Simulation"
     ]
 }
