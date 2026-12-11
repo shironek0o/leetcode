@@ -2,7 +2,7 @@
 
 <!-- LEETCODE-STATS:START -->
 
-**Solve Problem: 58**
+**Solve Problem: 64**
 
 ### By topic
 
@@ -10,10 +10,11 @@
 | --- | ---: |
 | Array | 9 |
 | Dynamic Programming | 8 |
+| String | 7 |
 | Hash Table | 6 |
 | Simulation | 6 |
-| String | 6 |
 | Strings | 6 |
+| Uncategorized | 5 |
 | Union-Find | 4 |
 | Binary Search | 3 |
 | Greedy | 3 |
@@ -27,6 +28,7 @@
 | Prefix & Suffix Aggregates | 2 |
 | Prefix Sum | 2 |
 | Sets & Maps | 2 |
+| Two Pointers | 2 |
 | Backtracking | 1 |
 | Breadth-First Search | 1 |
 | Bucket Sort | 1 |
@@ -48,7 +50,6 @@
 | String Matching | 1 |
 | Topological Sort | 1 |
 | Tree Traversal | 1 |
-| Two Pointers | 1 |
 
 ### Solutions
 
@@ -102,6 +103,7 @@
 | 3934 | [Smallest Unique Subarray](https://leetcode.com/problems/smallest-unique-subarray/) | Binary Search | [Code](./3934.smallest-unique-subarray.cpp) |
 | 3946 | [Maximum Number Of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | Dynamic Programming | [Code](./3946.maximum-number-of-items-from-sale-i.cpp) |
 | 3947 | [Maximum Number Of Items From Sale Ii](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | Greedy | [Code](./3947.maximum-number-of-items-from-sale-ii.cpp) |
+| 3983 | [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | String, Two Pointers | [Code](./3983.subsequence-after-one-replacement.cpp) |
 | 4116 | [Assign Umbrella On Rainy Days](https://leetcode.com/problems/assign-umbrella-on-rainy-days/) | Simulation | [Code](./4116.assign-umbrella-on-rainy-days.cpp) |
 | 4117 | [Minimum Range After Sum Operations](https://leetcode.com/problems/minimum-range-after-sum-operations/) | Math | [Code](./4117.minimum-range-after-sum-operations.cpp) |
 | 4120 | [Count Dominant Elements](https://leetcode.com/problems/count-dominant-elements/) | Arrays | [Code](./4120.count-dominant-elements.cpp) |
@@ -112,5 +114,10 @@
 | 4126 | [Count Valid K Distance Strings](https://leetcode.com/problems/count-valid-k-distance-strings/) | Math | [Code](./4126.count-valid-k-distance-strings.cpp) |
 | 4127 | [Maximum Billboard Revenue](https://leetcode.com/problems/maximum-billboard-revenue/) | Dynamic Programming | [Code](./4127.maximum-billboard-revenue.cpp) |
 | 4128 | [Weighted Range Sum Queries](https://leetcode.com/problems/weighted-range-sum-queries/) | Fenwick Tree | [Code](./4128.weighted-range-sum-queries.cpp) |
+| 4133 | [Longest Mirror Subsequence](https://leetcode.com/problems/longest-mirror-subsequence/) | Uncategorized | [Code](./4133.longest-mirror-subsequence.cpp) |
+| 4134 | [K Step Array Simulation](https://leetcode.com/problems/k-step-array-simulation/) | Uncategorized | [Code](./4134.k-step-array-simulation.cpp) |
+| 4135 | [Minimum Steps To Target Cell](https://leetcode.com/problems/minimum-steps-to-target-cell/) | Uncategorized | [Code](./4135.minimum-steps-to-target-cell.cpp) |
+| 4136 | [Minimum Operations To Make Array Palindromic](https://leetcode.com/problems/minimum-operations-to-make-array-palindromic/) | Uncategorized | [Code](./4136.minimum-operations-to-make-array-palindromic.cpp) |
+| 4137 | [Sort Array Using Prefix Reversals Ii](https://leetcode.com/problems/sort-array-using-prefix-reversals-ii/) | Uncategorized | [Code](./4137.sort-array-using-prefix-reversals-ii.cpp) |
 
 <!-- LEETCODE-STATS:END -->
