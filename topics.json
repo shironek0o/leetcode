@@ -121,5 +121,9 @@
         "Array",
         "Hash Table",
         "Simulation"
+    ],
+    "3983": [
+        "String",
+        "Two Pointers"
     ]
 }
