@@ -2,29 +2,29 @@
 
 <!-- LEETCODE-STATS:START -->
 
-**Solve Problem: 64**
+**Solve Problem: 65**
 
 ### By topic
 
 | Topic | Problems |
 | --- | ---: |
-| Array | 9 |
+| Array | 10 |
 | Dynamic Programming | 8 |
 | String | 7 |
 | Hash Table | 6 |
 | Simulation | 6 |
 | Strings | 6 |
 | Uncategorized | 5 |
+| Greedy | 4 |
+| Sorting | 4 |
 | Union-Find | 4 |
 | Binary Search | 3 |
-| Greedy | 3 |
+| Math | 3 |
 | Sliding Window & Two Pointers | 3 |
-| Sorting | 3 |
 | Arrays | 2 |
 | Depth-First Search | 2 |
 | Graph Theory | 2 |
 | Graph Traversal | 2 |
-| Math | 2 |
 | Prefix & Suffix Aggregates | 2 |
 | Prefix Sum | 2 |
 | Sets & Maps | 2 |
@@ -99,6 +99,7 @@
 | 3364 | [Minimum Positive Sum Subarray](https://leetcode.com/problems/minimum-positive-sum-subarray/) | Sliding Window & Two Pointers | [Code](./3364.minimum-positive-sum-subarray.cpp) |
 | 3411 | [Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | Sliding Window & Two Pointers | [Code](./3411.maximum-subarray-with-equal-products.cpp) |
 | 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Simulation, Stack, String | [Code](./3561.resulting-string-after-adjacent-removals.cpp) |
+| 3732 | [Maximum Product Of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | Array, Greedy, Math, Sorting | [Code](./3732.maximum-product-of-three-elements-after-one-replacement.cpp) |
 | 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | String, Two Pointers | [Code](./3884.first-matching-character-from-both-ends.cpp) |
 | 3934 | [Smallest Unique Subarray](https://leetcode.com/problems/smallest-unique-subarray/) | Binary Search | [Code](./3934.smallest-unique-subarray.cpp) |
 | 3946 | [Maximum Number Of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | Dynamic Programming | [Code](./3946.maximum-number-of-items-from-sale-i.cpp) |
