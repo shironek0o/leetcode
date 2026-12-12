@@ -125,5 +125,11 @@
     "3983": [
         "String",
         "Two Pointers"
+    ],
+    "3732": [
+        "Array",
+        "Greedy",
+        "Math",
+        "Sorting"
     ]
 }
