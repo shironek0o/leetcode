@@ -2,19 +2,19 @@
 
 <!-- LEETCODE-STATS:START -->
 
-**Solve Problem: 65**
+**Solve Problem: 70**
 
 ### By topic
 
 | Topic | Problems |
 | --- | ---: |
 | Array | 10 |
+| Uncategorized | 9 |
 | Dynamic Programming | 8 |
-| String | 7 |
+| String | 8 |
 | Hash Table | 6 |
 | Simulation | 6 |
 | Strings | 6 |
-| Uncategorized | 5 |
 | Greedy | 4 |
 | Sorting | 4 |
 | Union-Find | 4 |
@@ -82,6 +82,7 @@
 | 1352 | [Product Of The Last K Numbers](https://leetcode.com/problems/product-of-the-last-k-numbers/) | Prefix & Suffix Aggregates | [Code](./1352.product-of-the-last-k-numbers.cpp) |
 | 1357 | [Apply Discount Every N Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | Simulation | [Code](./1357.apply-discount-every-n-orders.cpp) |
 | 1524 | [Number Of Sub Arrays With Odd Sum](https://leetcode.com/problems/number-of-sub-arrays-with-odd-sum/) | Dynamic Programming | [Code](./1524.number-of-sub-arrays-with-odd-sum.cpp) |
+| 1844 | [Replace All Digits With Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | String | [Code](./1844.replace-all-digits-with-characters.cpp) |
 | 2076 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | Union-Find | [Code](./2076.process-restricted-friend-requests.cpp) |
 | 2086 | [Minimum Number Of Food Buckets To Feed The Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Dynamic Programming, Greedy, String | [Code](./2086.minimum-number-of-food-buckets-to-feed-the-hamsters.cpp) |
 | 2097 | [Valid Arrangement Of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | Array, Depth-First Search, Eulerian Circuit, Eulerian Path, Graph Theory, Semi-Eulerian Graph | [Code](./2097.valid-arrangement-of-pairs.cpp) |
@@ -120,5 +121,9 @@
 | 4135 | [Minimum Steps To Target Cell](https://leetcode.com/problems/minimum-steps-to-target-cell/) | Uncategorized | [Code](./4135.minimum-steps-to-target-cell.cpp) |
 | 4136 | [Minimum Operations To Make Array Palindromic](https://leetcode.com/problems/minimum-operations-to-make-array-palindromic/) | Uncategorized | [Code](./4136.minimum-operations-to-make-array-palindromic.cpp) |
 | 4137 | [Sort Array Using Prefix Reversals Ii](https://leetcode.com/problems/sort-array-using-prefix-reversals-ii/) | Uncategorized | [Code](./4137.sort-array-using-prefix-reversals-ii.cpp) |
+| 4139 | [Longest Subsequence With Prime Differences I](https://leetcode.com/problems/longest-subsequence-with-prime-differences-i/) | Uncategorized | [Code](./4139.longest-subsequence-with-prime-differences-i.cpp) |
+| 4140 | [Count Pairs With Equal Digit Sum And Index Gap](https://leetcode.com/problems/count-pairs-with-equal-digit-sum-and-index-gap/) | Uncategorized | [Code](./4140.count-pairs-with-equal-digit-sum-and-index-gap.cpp) |
+| 4141 | [Longest Subsequence With Prime Differences Ii](https://leetcode.com/problems/longest-subsequence-with-prime-differences-ii/) | Uncategorized | [Code](./4141.longest-subsequence-with-prime-differences-ii.cpp) |
+| 4142 | [Smallest Balanced Split Queries](https://leetcode.com/problems/smallest-balanced-split-queries/) | Uncategorized | [Code](./4142.smallest-balanced-split-queries.cpp) |
 
 <!-- LEETCODE-STATS:END -->
