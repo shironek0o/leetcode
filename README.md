@@ -2,32 +2,35 @@
 
 <!-- LEETCODE-STATS:START -->
 
-**Solve Problem: 70**
+**Solve Problem: 73**
 
 ### By topic
 
 | Topic | Problems |
 | --- | ---: |
-| Array | 10 |
+| Array | 12 |
+| Dynamic Programming | 9 |
 | Uncategorized | 9 |
-| Dynamic Programming | 8 |
 | String | 8 |
+| Simulation | 7 |
 | Hash Table | 6 |
-| Simulation | 6 |
 | Strings | 6 |
 | Greedy | 4 |
+| Math | 4 |
 | Sorting | 4 |
 | Union-Find | 4 |
 | Binary Search | 3 |
-| Math | 3 |
 | Sliding Window & Two Pointers | 3 |
 | Arrays | 2 |
 | Depth-First Search | 2 |
 | Graph Theory | 2 |
 | Graph Traversal | 2 |
+| Matrix | 2 |
 | Prefix & Suffix Aggregates | 2 |
 | Prefix Sum | 2 |
+| Recursion | 2 |
 | Sets & Maps | 2 |
+| Stack | 2 |
 | Two Pointers | 2 |
 | Backtracking | 1 |
 | Breadth-First Search | 1 |
@@ -41,12 +44,9 @@
 | Fenwick Tree | 1 |
 | Heap (Priority Queue) | 1 |
 | Intervals | 1 |
-| Matrix | 1 |
 | Monotonic Stack | 1 |
 | Quickselect | 1 |
-| Recursion | 1 |
 | Semi-Eulerian Graph | 1 |
-| Stack | 1 |
 | String Matching | 1 |
 | Topological Sort | 1 |
 | Tree Traversal | 1 |
@@ -63,6 +63,7 @@
 | 22 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Backtracking | [Code](./22.generate-parentheses.cpp) |
 | 36 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | Array, Hash Table, Matrix | [Code](./36.valid-sudoku.cpp) |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Array, Hash Table, Sorting, String | [Code](./49.group-anagrams.cpp) |
+| 50 | [Powx N](https://leetcode.com/problems/powx-n/) | Math, Recursion | [Code](./50.powx-n.cpp) |
 | 56 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) | Intervals | [Code](./56.merge-intervals.cpp) |
 | 84 | [Largest Rectangle In Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) | Monotonic Stack | [Code](./84.largest-rectangle-in-histogram.cpp) |
 | 121 | [Best Time To Buy And Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Prefix & Suffix Aggregates | [Code](./121.best-time-to-buy-and-sell-stock.cpp) |
@@ -75,6 +76,7 @@
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Strings | [Code](./242.valid-anagram.cpp) |
 | 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Array, Bucket Sort, Counting, Divide and Conquer, Hash Table, Heap (Priority Queue), Quickselect, Sorting | [Code](./347.top-k-frequent-elements.cpp) |
 | 647 | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | Sliding Window & Two Pointers | [Code](./647.palindromic-substrings.cpp) |
+| 735 | [Asteroid Collision](https://leetcode.com/problems/asteroid-collision/) | Array, Simulation, Stack | [Code](./735.asteroid-collision.cpp) |
 | 981 | [Time Based Key Value Store](https://leetcode.com/problems/time-based-key-value-store/) | Binary Search | [Code](./981.time-based-key-value-store.cpp) |
 | 994 | [Rotting Oranges](https://leetcode.com/problems/rotting-oranges/) | Graph Traversal | [Code](./994.rotting-oranges.cpp) |
 | 1202 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | Union-Find | [Code](./1202.smallest-string-with-swaps.cpp) |
@@ -85,6 +87,7 @@
 | 1844 | [Replace All Digits With Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | String | [Code](./1844.replace-all-digits-with-characters.cpp) |
 | 2076 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | Union-Find | [Code](./2076.process-restricted-friend-requests.cpp) |
 | 2086 | [Minimum Number Of Food Buckets To Feed The Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Dynamic Programming, Greedy, String | [Code](./2086.minimum-number-of-food-buckets-to-feed-the-hamsters.cpp) |
+| 2088 | [Count Fertile Pyramids In A Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | Array, Dynamic Programming, Matrix | [Code](./2088.count-fertile-pyramids-in-a-land.cpp) |
 | 2097 | [Valid Arrangement Of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | Array, Depth-First Search, Eulerian Circuit, Eulerian Path, Graph Theory, Semi-Eulerian Graph | [Code](./2097.valid-arrangement-of-pairs.cpp) |
 | 2124 | [Check If All As Appears Before All Bs](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) | Strings | [Code](./2124.check-if-all-as-appears-before-all-bs.cpp) |
 | 2243 | [Calculate Digit Sum Of A String](https://leetcode.com/problems/calculate-digit-sum-of-a-string/) | Simulation | [Code](./2243.calculate-digit-sum-of-a-string.cpp) |
