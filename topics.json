@@ -134,5 +134,19 @@
     ],
     "1844": [
         "String"
+    ],
+    "50": [
+        "Math",
+        "Recursion"
+    ],
+    "735": [
+        "Array",
+        "Simulation",
+        "Stack"
+    ],
+    "2088": [
+        "Array",
+        "Dynamic Programming",
+        "Matrix"
     ]
 }
