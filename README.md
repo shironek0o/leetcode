@@ -2,13 +2,13 @@
 
 <!-- LEETCODE-STATS:START -->
 
-**Solve Problem: 73**
+**Solve Problem: 74**
 
 ### By topic
 
 | Topic | Problems |
 | --- | ---: |
-| Array | 12 |
+| Array | 13 |
 | Dynamic Programming | 9 |
 | Uncategorized | 9 |
 | String | 8 |
@@ -20,12 +20,13 @@
 | Sorting | 4 |
 | Union-Find | 4 |
 | Binary Search | 3 |
+| Depth-First Search | 3 |
+| Matrix | 3 |
 | Sliding Window & Two Pointers | 3 |
 | Arrays | 2 |
-| Depth-First Search | 2 |
+| Breadth-First Search | 2 |
 | Graph Theory | 2 |
 | Graph Traversal | 2 |
-| Matrix | 2 |
 | Prefix & Suffix Aggregates | 2 |
 | Prefix Sum | 2 |
 | Recursion | 2 |
@@ -33,7 +34,6 @@
 | Stack | 2 |
 | Two Pointers | 2 |
 | Backtracking | 1 |
-| Breadth-First Search | 1 |
 | Bucket Sort | 1 |
 | Counting | 1 |
 | Data Structure Design | 1 |
@@ -85,6 +85,7 @@
 | 1357 | [Apply Discount Every N Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | Simulation | [Code](./1357.apply-discount-every-n-orders.cpp) |
 | 1524 | [Number Of Sub Arrays With Odd Sum](https://leetcode.com/problems/number-of-sub-arrays-with-odd-sum/) | Dynamic Programming | [Code](./1524.number-of-sub-arrays-with-odd-sum.cpp) |
 | 1844 | [Replace All Digits With Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | String | [Code](./1844.replace-all-digits-with-characters.cpp) |
+| 1992 | [Find All Groups Of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | Array, Breadth-First Search, Depth-First Search, Matrix | [Code](./1992.find-all-groups-of-farmland.cpp) |
 | 2076 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | Union-Find | [Code](./2076.process-restricted-friend-requests.cpp) |
 | 2086 | [Minimum Number Of Food Buckets To Feed The Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Dynamic Programming, Greedy, String | [Code](./2086.minimum-number-of-food-buckets-to-feed-the-hamsters.cpp) |
 | 2088 | [Count Fertile Pyramids In A Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | Array, Dynamic Programming, Matrix | [Code](./2088.count-fertile-pyramids-in-a-land.cpp) |

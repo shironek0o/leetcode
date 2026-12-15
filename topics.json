@@ -148,5 +148,11 @@
         "Array",
         "Dynamic Programming",
         "Matrix"
+    ],
+    "1992": [
+        "Array",
+        "Breadth-First Search",
+        "Depth-First Search",
+        "Matrix"
     ]
 }
