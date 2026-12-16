@@ -2,15 +2,15 @@
 
 <!-- LEETCODE-STATS:START -->
 
-**Solve Problem: 74**
+**Solve Problem: 76**
 
 ### By topic
 
 | Topic | Problems |
 | --- | ---: |
-| Array | 13 |
-| Dynamic Programming | 9 |
-| Uncategorized | 9 |
+| Array | 14 |
+| Dynamic Programming | 10 |
+| Uncategorized | 10 |
 | String | 8 |
 | Simulation | 7 |
 | Hash Table | 6 |
@@ -105,6 +105,7 @@
 | 3411 | [Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | Sliding Window & Two Pointers | [Code](./3411.maximum-subarray-with-equal-products.cpp) |
 | 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Simulation, Stack, String | [Code](./3561.resulting-string-after-adjacent-removals.cpp) |
 | 3732 | [Maximum Product Of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | Array, Greedy, Math, Sorting | [Code](./3732.maximum-product-of-three-elements-after-one-replacement.cpp) |
+| 3738 | [Longest Non Decreasing Subarray After Replacing At Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Array, Dynamic Programming | [Code](./3738.longest-non-decreasing-subarray-after-replacing-at-most-one-element.cpp) |
 | 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | String, Two Pointers | [Code](./3884.first-matching-character-from-both-ends.cpp) |
 | 3934 | [Smallest Unique Subarray](https://leetcode.com/problems/smallest-unique-subarray/) | Binary Search | [Code](./3934.smallest-unique-subarray.cpp) |
 | 3946 | [Maximum Number Of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | Dynamic Programming | [Code](./3946.maximum-number-of-items-from-sale-i.cpp) |
@@ -112,6 +113,7 @@
 | 3983 | [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | String, Two Pointers | [Code](./3983.subsequence-after-one-replacement.cpp) |
 | 4116 | [Assign Umbrella On Rainy Days](https://leetcode.com/problems/assign-umbrella-on-rainy-days/) | Simulation | [Code](./4116.assign-umbrella-on-rainy-days.cpp) |
 | 4117 | [Minimum Range After Sum Operations](https://leetcode.com/problems/minimum-range-after-sum-operations/) | Math | [Code](./4117.minimum-range-after-sum-operations.cpp) |
+| 4118 | [Minimum Operations To Make Mountain Array I](https://leetcode.com/problems/minimum-operations-to-make-mountain-array-i/) | Uncategorized | [Code](./4118.minimum-operations-to-make-mountain-array-i.cpp) |
 | 4120 | [Count Dominant Elements](https://leetcode.com/problems/count-dominant-elements/) | Arrays | [Code](./4120.count-dominant-elements.cpp) |
 | 4121 | [Minimum Cost To Make All Array Elements Equal](https://leetcode.com/problems/minimum-cost-to-make-all-array-elements-equal/) | Arrays | [Code](./4121.minimum-cost-to-make-all-array-elements-equal.cpp) |
 | 4122 | [Earliest Signal Activation Times](https://leetcode.com/problems/earliest-signal-activation-times/) | Graph Traversal | [Code](./4122.earliest-signal-activation-times.cpp) |
