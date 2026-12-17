@@ -2,13 +2,13 @@
 
 <!-- LEETCODE-STATS:START -->
 
-**Solve Problem: 76**
+**Solve Problem: 77**
 
 ### By topic
 
 | Topic | Problems |
 | --- | ---: |
-| Array | 14 |
+| Array | 15 |
 | Dynamic Programming | 10 |
 | Uncategorized | 10 |
 | String | 8 |
@@ -39,6 +39,7 @@
 | Data Structure Design | 1 |
 | Directed Acyclic Graph | 1 |
 | Divide and Conquer | 1 |
+| Enumeration | 1 |
 | Eulerian Circuit | 1 |
 | Eulerian Path | 1 |
 | Fenwick Tree | 1 |
@@ -106,6 +107,7 @@
 | 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Simulation, Stack, String | [Code](./3561.resulting-string-after-adjacent-removals.cpp) |
 | 3732 | [Maximum Product Of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | Array, Greedy, Math, Sorting | [Code](./3732.maximum-product-of-three-elements-after-one-replacement.cpp) |
 | 3738 | [Longest Non Decreasing Subarray After Replacing At Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Array, Dynamic Programming | [Code](./3738.longest-non-decreasing-subarray-after-replacing-at-most-one-element.cpp) |
+| 3872 | [Longest Arithmetic Sequence After Changing At Most One Element](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) | Array, Enumeration | [Code](./3872.longest-arithmetic-sequence-after-changing-at-most-one-element.cpp) |
 | 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | String, Two Pointers | [Code](./3884.first-matching-character-from-both-ends.cpp) |
 | 3934 | [Smallest Unique Subarray](https://leetcode.com/problems/smallest-unique-subarray/) | Binary Search | [Code](./3934.smallest-unique-subarray.cpp) |
 | 3946 | [Maximum Number Of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | Dynamic Programming | [Code](./3946.maximum-number-of-items-from-sale-i.cpp) |
