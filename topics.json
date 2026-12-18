@@ -162,5 +162,11 @@
     "3872": [
         "Array",
         "Enumeration"
+    ],
+    "3500": [
+        "Array",
+        "Dynamic Programming",
+        "Li Chao Tree",
+        "Prefix Sum"
     ]
 }
