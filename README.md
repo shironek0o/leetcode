@@ -2,14 +2,14 @@
 
 <!-- LEETCODE-STATS:START -->
 
-**Solve Problem: 77**
+**Solve Problem: 78**
 
 ### By topic
 
 | Topic | Problems |
 | --- | ---: |
-| Array | 15 |
-| Dynamic Programming | 10 |
+| Array | 16 |
+| Dynamic Programming | 11 |
 | Uncategorized | 10 |
 | String | 8 |
 | Simulation | 7 |
@@ -22,13 +22,13 @@
 | Binary Search | 3 |
 | Depth-First Search | 3 |
 | Matrix | 3 |
+| Prefix Sum | 3 |
 | Sliding Window & Two Pointers | 3 |
 | Arrays | 2 |
 | Breadth-First Search | 2 |
 | Graph Theory | 2 |
 | Graph Traversal | 2 |
 | Prefix & Suffix Aggregates | 2 |
-| Prefix Sum | 2 |
 | Recursion | 2 |
 | Sets & Maps | 2 |
 | Stack | 2 |
@@ -45,6 +45,7 @@
 | Fenwick Tree | 1 |
 | Heap (Priority Queue) | 1 |
 | Intervals | 1 |
+| Li Chao Tree | 1 |
 | Monotonic Stack | 1 |
 | Quickselect | 1 |
 | Semi-Eulerian Graph | 1 |
@@ -104,6 +105,7 @@
 | 3360 | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | Simulation | [Code](./3360.stone-removal-game.cpp) |
 | 3364 | [Minimum Positive Sum Subarray](https://leetcode.com/problems/minimum-positive-sum-subarray/) | Sliding Window & Two Pointers | [Code](./3364.minimum-positive-sum-subarray.cpp) |
 | 3411 | [Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | Sliding Window & Two Pointers | [Code](./3411.maximum-subarray-with-equal-products.cpp) |
+| 3500 | [Minimum Cost To Divide Array Into Subarrays](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/) | Array, Dynamic Programming, Li Chao Tree, Prefix Sum | [Code](./3500.minimum-cost-to-divide-array-into-subarrays.cpp) |
 | 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Simulation, Stack, String | [Code](./3561.resulting-string-after-adjacent-removals.cpp) |
 | 3732 | [Maximum Product Of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | Array, Greedy, Math, Sorting | [Code](./3732.maximum-product-of-three-elements-after-one-replacement.cpp) |
 | 3738 | [Longest Non Decreasing Subarray After Replacing At Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Array, Dynamic Programming | [Code](./3738.longest-non-decreasing-subarray-after-replacing-at-most-one-element.cpp) |
