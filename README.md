@@ -2,22 +2,22 @@
 
 <!-- LEETCODE-STATS:START -->
 
-**Solve Problem: 84**
+**Solve Problem: 88**
 
 ### By topic
 
 | Topic | Problems |
 | --- | ---: |
 | Array | 20 |
+| Uncategorized | 13 |
 | Dynamic Programming | 11 |
-| String | 10 |
-| Uncategorized | 10 |
+| String | 11 |
+| Hash Table | 7 |
 | Simulation | 7 |
-| Hash Table | 6 |
 | Strings | 6 |
+| Math | 5 |
 | Sorting | 5 |
 | Greedy | 4 |
-| Math | 4 |
 | Two Pointers | 4 |
 | Union-Find | 4 |
 | Backtracking | 3 |
@@ -65,6 +65,7 @@
 | 8 | [String To Integer Atoi](https://leetcode.com/problems/string-to-integer-atoi/) | Strings | [Code](./8.string-to-integer-atoi.cpp) |
 | 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Strings | [Code](./9.palindrome-number.cpp) |
 | 10 | [Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | Dynamic Programming, Recursion, String | [Code](./10.regular-expression-matching.cpp) |
+| 13 | [Roman To Integer](https://leetcode.com/problems/roman-to-integer/) | Hash Table, Math, String | [Code](./13.roman-to-integer.cpp) |
 | 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Array, String, Trie | [Code](./14.longest-common-prefix.cpp) |
 | 18 | [4Sum](https://leetcode.com/problems/4sum/) | Array, Sorting, Two Pointers | [Code](./18.4sum.cpp) |
 | 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Linked List, Recursion | [Code](./21.merge-two-sorted-lists.cpp) |
@@ -144,5 +145,8 @@
 | 4140 | [Count Pairs With Equal Digit Sum And Index Gap](https://leetcode.com/problems/count-pairs-with-equal-digit-sum-and-index-gap/) | Uncategorized | [Code](./4140.count-pairs-with-equal-digit-sum-and-index-gap.cpp) |
 | 4141 | [Longest Subsequence With Prime Differences Ii](https://leetcode.com/problems/longest-subsequence-with-prime-differences-ii/) | Uncategorized | [Code](./4141.longest-subsequence-with-prime-differences-ii.cpp) |
 | 4142 | [Smallest Balanced Split Queries](https://leetcode.com/problems/smallest-balanced-split-queries/) | Uncategorized | [Code](./4142.smallest-balanced-split-queries.cpp) |
+| 4144 | [Sum Of Subarray Extremum Ratios I](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-i/) | Uncategorized | [Code](./4144.sum-of-subarray-extremum-ratios-i.cpp) |
+| 4145 | [Count Subarrays With Exactly Two Equal Endpoints](https://leetcode.com/problems/count-subarrays-with-exactly-two-equal-endpoints/) | Uncategorized | [Code](./4145.count-subarrays-with-exactly-two-equal-endpoints.cpp) |
+| 4146 | [Maximum Score With Switching And Decay Penalties I](https://leetcode.com/problems/maximum-score-with-switching-and-decay-penalties-i/) | Uncategorized | [Code](./4146.maximum-score-with-switching-and-decay-penalties-i.cpp) |
 
 <!-- LEETCODE-STATS:END -->
