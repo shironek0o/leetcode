@@ -24,7 +24,6 @@ class Solution {
             }
             stk.push_back(a);
         }
-
         return stk;
     }
 };
