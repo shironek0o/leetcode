@@ -168,5 +168,33 @@
         "Dynamic Programming",
         "Li Chao Tree",
         "Prefix Sum"
+    ],
+    "14": [
+        "Array",
+        "String",
+        "Trie"
+    ],
+    "18": [
+        "Array",
+        "Sorting",
+        "Two Pointers"
+    ],
+    "21": [
+        "Linked List",
+        "Recursion"
+    ],
+    "51": [
+        "Algorithm X",
+        "Array",
+        "Backtracking"
+    ],
+    "52": [
+        "Algorithm X",
+        "Backtracking"
+    ],
+    "1961": [
+        "Array",
+        "String",
+        "Two Pointers"
     ]
 }
