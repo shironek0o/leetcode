@@ -2,38 +2,39 @@
 
 <!-- LEETCODE-STATS:START -->
 
-**Solve Problem: 78**
+**Solve Problem: 84**
 
 ### By topic
 
 | Topic | Problems |
 | --- | ---: |
-| Array | 16 |
+| Array | 20 |
 | Dynamic Programming | 11 |
+| String | 10 |
 | Uncategorized | 10 |
-| String | 8 |
 | Simulation | 7 |
 | Hash Table | 6 |
 | Strings | 6 |
+| Sorting | 5 |
 | Greedy | 4 |
 | Math | 4 |
-| Sorting | 4 |
+| Two Pointers | 4 |
 | Union-Find | 4 |
+| Backtracking | 3 |
 | Binary Search | 3 |
 | Depth-First Search | 3 |
 | Matrix | 3 |
 | Prefix Sum | 3 |
+| Recursion | 3 |
 | Sliding Window & Two Pointers | 3 |
+| Algorithm X | 2 |
 | Arrays | 2 |
 | Breadth-First Search | 2 |
 | Graph Theory | 2 |
 | Graph Traversal | 2 |
 | Prefix & Suffix Aggregates | 2 |
-| Recursion | 2 |
 | Sets & Maps | 2 |
 | Stack | 2 |
-| Two Pointers | 2 |
-| Backtracking | 1 |
 | Bucket Sort | 1 |
 | Counting | 1 |
 | Data Structure Design | 1 |
@@ -46,12 +47,14 @@
 | Heap (Priority Queue) | 1 |
 | Intervals | 1 |
 | Li Chao Tree | 1 |
+| Linked List | 1 |
 | Monotonic Stack | 1 |
 | Quickselect | 1 |
 | Semi-Eulerian Graph | 1 |
 | String Matching | 1 |
 | Topological Sort | 1 |
 | Tree Traversal | 1 |
+| Trie | 1 |
 
 ### Solutions
 
@@ -62,10 +65,15 @@
 | 8 | [String To Integer Atoi](https://leetcode.com/problems/string-to-integer-atoi/) | Strings | [Code](./8.string-to-integer-atoi.cpp) |
 | 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Strings | [Code](./9.palindrome-number.cpp) |
 | 10 | [Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | Dynamic Programming, Recursion, String | [Code](./10.regular-expression-matching.cpp) |
+| 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Array, String, Trie | [Code](./14.longest-common-prefix.cpp) |
+| 18 | [4Sum](https://leetcode.com/problems/4sum/) | Array, Sorting, Two Pointers | [Code](./18.4sum.cpp) |
+| 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Linked List, Recursion | [Code](./21.merge-two-sorted-lists.cpp) |
 | 22 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Backtracking | [Code](./22.generate-parentheses.cpp) |
 | 36 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | Array, Hash Table, Matrix | [Code](./36.valid-sudoku.cpp) |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Array, Hash Table, Sorting, String | [Code](./49.group-anagrams.cpp) |
 | 50 | [Powx N](https://leetcode.com/problems/powx-n/) | Math, Recursion | [Code](./50.powx-n.cpp) |
+| 51 | [N Queens](https://leetcode.com/problems/n-queens/) | Algorithm X, Array, Backtracking | [Code](./51.n-queens.cpp) |
+| 52 | [N Queens Ii](https://leetcode.com/problems/n-queens-ii/) | Algorithm X, Backtracking | [Code](./52.n-queens-ii.cpp) |
 | 56 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) | Intervals | [Code](./56.merge-intervals.cpp) |
 | 84 | [Largest Rectangle In Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) | Monotonic Stack | [Code](./84.largest-rectangle-in-histogram.cpp) |
 | 121 | [Best Time To Buy And Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Prefix & Suffix Aggregates | [Code](./121.best-time-to-buy-and-sell-stock.cpp) |
@@ -87,6 +95,7 @@
 | 1357 | [Apply Discount Every N Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | Simulation | [Code](./1357.apply-discount-every-n-orders.cpp) |
 | 1524 | [Number Of Sub Arrays With Odd Sum](https://leetcode.com/problems/number-of-sub-arrays-with-odd-sum/) | Dynamic Programming | [Code](./1524.number-of-sub-arrays-with-odd-sum.cpp) |
 | 1844 | [Replace All Digits With Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | String | [Code](./1844.replace-all-digits-with-characters.cpp) |
+| 1961 | [Check If String Is A Prefix Of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Array, String, Two Pointers | [Code](./1961.check-if-string-is-a-prefix-of-array.cpp) |
 | 1992 | [Find All Groups Of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | Array, Breadth-First Search, Depth-First Search, Matrix | [Code](./1992.find-all-groups-of-farmland.cpp) |
 | 2076 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | Union-Find | [Code](./2076.process-restricted-friend-requests.cpp) |
 | 2086 | [Minimum Number Of Food Buckets To Feed The Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Dynamic Programming, Greedy, String | [Code](./2086.minimum-number-of-food-buckets-to-feed-the-hamsters.cpp) |
