@@ -201,5 +201,10 @@
         "Hash Table",
         "Math",
         "String"
+    ],
+    "2104": [
+        "Array",
+        "Monotonic Stack",
+        "Stack"
     ]
 }

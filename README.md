@@ -2,14 +2,14 @@
 
 <!-- LEETCODE-STATS:START -->
 
-**Solve Problem: 88**
+**Solve Problem: 90**
 
 ### By topic
 
 | Topic | Problems |
 | --- | ---: |
-| Array | 20 |
-| Uncategorized | 13 |
+| Array | 21 |
+| Uncategorized | 14 |
 | Dynamic Programming | 11 |
 | String | 11 |
 | Hash Table | 7 |
@@ -27,14 +27,15 @@
 | Prefix Sum | 3 |
 | Recursion | 3 |
 | Sliding Window & Two Pointers | 3 |
+| Stack | 3 |
 | Algorithm X | 2 |
 | Arrays | 2 |
 | Breadth-First Search | 2 |
 | Graph Theory | 2 |
 | Graph Traversal | 2 |
+| Monotonic Stack | 2 |
 | Prefix & Suffix Aggregates | 2 |
 | Sets & Maps | 2 |
-| Stack | 2 |
 | Bucket Sort | 1 |
 | Counting | 1 |
 | Data Structure Design | 1 |
@@ -48,7 +49,6 @@
 | Intervals | 1 |
 | Li Chao Tree | 1 |
 | Linked List | 1 |
-| Monotonic Stack | 1 |
 | Quickselect | 1 |
 | Semi-Eulerian Graph | 1 |
 | String Matching | 1 |
@@ -102,6 +102,7 @@
 | 2086 | [Minimum Number Of Food Buckets To Feed The Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Dynamic Programming, Greedy, String | [Code](./2086.minimum-number-of-food-buckets-to-feed-the-hamsters.cpp) |
 | 2088 | [Count Fertile Pyramids In A Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | Array, Dynamic Programming, Matrix | [Code](./2088.count-fertile-pyramids-in-a-land.cpp) |
 | 2097 | [Valid Arrangement Of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | Array, Depth-First Search, Eulerian Circuit, Eulerian Path, Graph Theory, Semi-Eulerian Graph | [Code](./2097.valid-arrangement-of-pairs.cpp) |
+| 2104 | [Sum Of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/) | Array, Monotonic Stack, Stack | [Code](./2104.sum-of-subarray-ranges.cpp) |
 | 2124 | [Check If All As Appears Before All Bs](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) | Strings | [Code](./2124.check-if-all-as-appears-before-all-bs.cpp) |
 | 2243 | [Calculate Digit Sum Of A String](https://leetcode.com/problems/calculate-digit-sum-of-a-string/) | Simulation | [Code](./2243.calculate-digit-sum-of-a-string.cpp) |
 | 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | Array, Prefix Sum | [Code](./2256.minimum-average-difference.cpp) |
@@ -148,5 +149,6 @@
 | 4144 | [Sum Of Subarray Extremum Ratios I](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-i/) | Uncategorized | [Code](./4144.sum-of-subarray-extremum-ratios-i.cpp) |
 | 4145 | [Count Subarrays With Exactly Two Equal Endpoints](https://leetcode.com/problems/count-subarrays-with-exactly-two-equal-endpoints/) | Uncategorized | [Code](./4145.count-subarrays-with-exactly-two-equal-endpoints.cpp) |
 | 4146 | [Maximum Score With Switching And Decay Penalties I](https://leetcode.com/problems/maximum-score-with-switching-and-decay-penalties-i/) | Uncategorized | [Code](./4146.maximum-score-with-switching-and-decay-penalties-i.cpp) |
+| 4150 | [Count Good Arrays](https://leetcode.com/problems/count-good-arrays/) | Uncategorized | [Code](./4150.count-good-arrays.cpp) |
 
 <!-- LEETCODE-STATS:END -->
