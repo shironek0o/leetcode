@@ -206,5 +206,12 @@
         "Array",
         "Monotonic Stack",
         "Stack"
+    ],
+    "3545": [
+        "Counting",
+        "Greedy",
+        "Hash Table",
+        "Sorting",
+        "String"
     ]
 }

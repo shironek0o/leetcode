@@ -2,7 +2,7 @@
 
 <!-- LEETCODE-STATS:START -->
 
-**Solve Problem: 90**
+**Solve Problem: 91**
 
 ### By topic
 
@@ -10,14 +10,14 @@
 | --- | ---: |
 | Array | 21 |
 | Uncategorized | 14 |
+| String | 12 |
 | Dynamic Programming | 11 |
-| String | 11 |
-| Hash Table | 7 |
+| Hash Table | 8 |
 | Simulation | 7 |
+| Sorting | 6 |
 | Strings | 6 |
+| Greedy | 5 |
 | Math | 5 |
-| Sorting | 5 |
-| Greedy | 4 |
 | Two Pointers | 4 |
 | Union-Find | 4 |
 | Backtracking | 3 |
@@ -31,13 +31,13 @@
 | Algorithm X | 2 |
 | Arrays | 2 |
 | Breadth-First Search | 2 |
+| Counting | 2 |
 | Graph Theory | 2 |
 | Graph Traversal | 2 |
 | Monotonic Stack | 2 |
 | Prefix & Suffix Aggregates | 2 |
 | Sets & Maps | 2 |
 | Bucket Sort | 1 |
-| Counting | 1 |
 | Data Structure Design | 1 |
 | Directed Acyclic Graph | 1 |
 | Divide and Conquer | 1 |
@@ -117,6 +117,7 @@
 | 3364 | [Minimum Positive Sum Subarray](https://leetcode.com/problems/minimum-positive-sum-subarray/) | Sliding Window & Two Pointers | [Code](./3364.minimum-positive-sum-subarray.cpp) |
 | 3411 | [Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | Sliding Window & Two Pointers | [Code](./3411.maximum-subarray-with-equal-products.cpp) |
 | 3500 | [Minimum Cost To Divide Array Into Subarrays](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/) | Array, Dynamic Programming, Li Chao Tree, Prefix Sum | [Code](./3500.minimum-cost-to-divide-array-into-subarrays.cpp) |
+| 3545 | [Minimum Deletions For At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Counting, Greedy, Hash Table, Sorting, String | [Code](./3545.minimum-deletions-for-at-most-k-distinct-characters.cpp) |
 | 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Simulation, Stack, String | [Code](./3561.resulting-string-after-adjacent-removals.cpp) |
 | 3732 | [Maximum Product Of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | Array, Greedy, Math, Sorting | [Code](./3732.maximum-product-of-three-elements-after-one-replacement.cpp) |
 | 3738 | [Longest Non Decreasing Subarray After Replacing At Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Array, Dynamic Programming | [Code](./3738.longest-non-decreasing-subarray-after-replacing-at-most-one-element.cpp) |
