@@ -2,7 +2,7 @@
 
 <!-- LEETCODE-STATS:START -->
 
-**Solve Problem: 92**
+**Solve Problem: 93**
 
 ### By topic
 
@@ -14,10 +14,10 @@
 | Dynamic Programming | 12 |
 | Hash Table | 9 |
 | Simulation | 7 |
+| Math | 6 |
 | Sorting | 6 |
 | Strings | 6 |
 | Greedy | 5 |
-| Math | 5 |
 | Two Pointers | 4 |
 | Union-Find | 4 |
 | Backtracking | 3 |
@@ -37,6 +37,7 @@
 | Monotonic Stack | 2 |
 | Prefix & Suffix Aggregates | 2 |
 | Sets & Maps | 2 |
+| Brainteaser | 1 |
 | Bucket Sort | 1 |
 | Data Structure Design | 1 |
 | Directed Acyclic Graph | 1 |
@@ -85,6 +86,7 @@
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Sets & Maps | [Code](./217.contains-duplicate.cpp) |
 | 238 | [Product Of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Array, Prefix Sum | [Code](./238.product-of-array-except-self.cpp) |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Strings | [Code](./242.valid-anagram.cpp) |
+| 319 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | Brainteaser, Math | [Code](./319.bulb-switcher.cpp) |
 | 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Array, Bucket Sort, Counting, Divide and Conquer, Hash Table, Heap (Priority Queue), Quickselect, Sorting | [Code](./347.top-k-frequent-elements.cpp) |
 | 647 | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | Sliding Window & Two Pointers | [Code](./647.palindromic-substrings.cpp) |
 | 735 | [Asteroid Collision](https://leetcode.com/problems/asteroid-collision/) | Array, Simulation, Stack | [Code](./735.asteroid-collision.cpp) |
