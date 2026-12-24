@@ -2,7 +2,7 @@
 
 <!-- LEETCODE-STATS:START -->
 
-**Solve Problem: 91**
+**Solve Problem: 92**
 
 ### By topic
 
@@ -10,9 +10,9 @@
 | --- | ---: |
 | Array | 21 |
 | Uncategorized | 14 |
-| String | 12 |
-| Dynamic Programming | 11 |
-| Hash Table | 8 |
+| String | 13 |
+| Dynamic Programming | 12 |
+| Hash Table | 9 |
 | Simulation | 7 |
 | Sorting | 6 |
 | Strings | 6 |
@@ -106,6 +106,7 @@
 | 2124 | [Check If All As Appears Before All Bs](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) | Strings | [Code](./2124.check-if-all-as-appears-before-all-bs.cpp) |
 | 2243 | [Calculate Digit Sum Of A String](https://leetcode.com/problems/calculate-digit-sum-of-a-string/) | Simulation | [Code](./2243.calculate-digit-sum-of-a-string.cpp) |
 | 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | Array, Prefix Sum | [Code](./2256.minimum-average-difference.cpp) |
+| 2262 | [Total Appeal Of A String](https://leetcode.com/problems/total-appeal-of-a-string/) | Dynamic Programming, Hash Table, String | [Code](./2262.total-appeal-of-a-string.cpp) |
 | 2295 | [Replace Elements In An Array](https://leetcode.com/problems/replace-elements-in-an-array/) | Array, Hash Table, Simulation | [Code](./2295.replace-elements-in-an-array.cpp) |
 | 2301 | [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | Array, Hash Table, String, String Matching | [Code](./2301.match-substring-after-replacement.cpp) |
 | 2567 | [Minimum Score By Changing Two Elements](https://leetcode.com/problems/minimum-score-by-changing-two-elements/) | Sorting | [Code](./2567.minimum-score-by-changing-two-elements.cpp) |
