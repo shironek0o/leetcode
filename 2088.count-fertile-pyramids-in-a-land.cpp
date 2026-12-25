@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=2088 lang=cpp
-//
-// [2088] Count Fertile Pyramids in a Land
-
-// @lc code=start
 class Solution {
    public:
     int countPyramids(vector<vector<int>> &grid) {
@@ -51,4 +46,3 @@ class Solution {
         return res;
     }
 };
-// @lc code=end

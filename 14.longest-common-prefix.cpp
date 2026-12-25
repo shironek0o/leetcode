@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=14 lang=cpp
-//
-// [14] Longest Common Prefix
-
-// @lc code=start
 class Solution {
    public:
     string longestCommonPrefix(vector<string> &strs) {
@@ -22,4 +17,3 @@ class Solution {
         return res;
     }
 };
-// @lc code=end

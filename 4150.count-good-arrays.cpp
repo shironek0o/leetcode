@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=4150 lang=cpp
-//
-// [4150] Count Good Arrays
-
-// @lc code=start
 using i64 = long long;
 
 constexpr int mod = 1E9 + 7;
@@ -36,4 +31,3 @@ class Solution {
         return res;
     }
 };
-// @lc code=end

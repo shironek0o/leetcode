@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=3360 lang=cpp
-//
-// [3360] Stone Removal Game
-
-// @lc code=start
 class Solution {
    public:
     bool canAliceWin(int n) {
@@ -16,4 +11,3 @@ class Solution {
         return alice;
     }
 };
-// @lc code=end

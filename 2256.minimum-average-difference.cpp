@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=2256 lang=cpp
-//
-// [2256] Minimum Average Difference
-
-// @lc code=start
 using i64 = long long;
 
 auto chmin(auto &a, auto b) { return (b < a and (a = b, true)); }
@@ -28,4 +23,3 @@ class Solution {
         return res;
     }
 };
-// @lc code=end

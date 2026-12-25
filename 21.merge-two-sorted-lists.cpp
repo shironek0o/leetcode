@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=21 lang=cpp
-//
-// [21] Merge Two Sorted Lists
-
-// @lc code=start
 /**
  * Definition for singly-linked list.
  * struct ListNode {
@@ -37,4 +32,3 @@ class Solution {
         return dummy.next;
     }
 };
-// @lc code=end

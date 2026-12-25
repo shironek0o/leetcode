@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=3364 lang=cpp
-//
-// [3364] Minimum Positive Sum Subarray
-
-// @lc code=start
 class Solution {
    public:
     int minimumSumSubarray(vector<int> &nums, int l, int r) {
@@ -27,4 +22,3 @@ class Solution {
         return res == 1E9 ? -1 : res;
     }
 };
-// @lc code=end

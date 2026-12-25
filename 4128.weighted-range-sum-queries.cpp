@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=4128 lang=cpp
-//
-// [4128] Weighted Range Sum Queries
-
-// @lc code=start
 using i64 = long long;
 template <typename T>
 struct Fenwick {
@@ -67,4 +62,3 @@ class Solution {
 // (i - l + 1) * num
 // (i + 1) * num - l * num
 // two fenwick
-// @lc code=end

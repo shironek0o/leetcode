@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=4121 lang=cpp
-//
-// [4121] Minimum Cost to Make All Array Elements Equal
-
-// @lc code=start
 using i64 = long long;
 
 class Solution {
@@ -30,4 +25,3 @@ class Solution {
         return res;
     }
 };
-// @lc code=end

@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=2086 lang=cpp
-//
-// [2086] Minimum Number of Food Buckets to Feed the Hamsters
-
-// @lc code=start
 class Solution {
    public:
     int minimumBuckets(string hamsters) {
@@ -33,4 +28,3 @@ class Solution {
         return res;
     }
 };
-// @lc code=end

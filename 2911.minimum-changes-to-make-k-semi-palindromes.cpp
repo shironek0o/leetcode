@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=2911 lang=cpp
-//
-// [2911] Minimum Changes to Make K Semi-palindromes
-
-// @lc code=start
 auto chmin(auto &a, auto b) { return (b < a and (a = b, true)); }
 auto chmax(auto &a, auto b) { return (b > a and (a = b, true)); }
 
@@ -48,4 +43,3 @@ class Solution {
         return dp[n][k];
     }
 };
-// @lc code=end

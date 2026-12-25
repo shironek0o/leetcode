@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=3411 lang=cpp
-//
-// [3411] Maximum Subarray With Equal Products
-
-// @lc code=start
 class Solution {
    public:
     int maxLength(vector<int> &nums) {
@@ -30,4 +25,3 @@ class Solution {
         return std::max(2, res);
     }
 };
-// @lc code=end

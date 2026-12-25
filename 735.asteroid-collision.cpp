@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=735 lang=cpp
-//
-// [735] Asteroid Collision
-
-// @lc code=start
 class Solution {
    public:
     vector<int> asteroidCollision(vector<int> &asteroids) {
@@ -27,4 +22,3 @@ class Solution {
         return stk;
     }
 };
-// @lc code=end

@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=3041 lang=cpp
-//
-// [3041] Maximize Consecutive Elements in an Array After Modification
-
-// @lc code=start
 bool chmin(auto &a, auto b) { return (b < a and (a = b, true)); }
 bool chmax(auto &a, auto b) { return (a < b and (a = b, true)); }
 
@@ -34,4 +29,3 @@ class Solution {
         return ans;
     }
 };
-// @lc code=end

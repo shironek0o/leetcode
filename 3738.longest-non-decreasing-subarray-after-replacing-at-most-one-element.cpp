@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=3738 lang=cpp
-//
-// [3738] Longest Non-Decreasing Subarray After Replacing at Most One Element
-
-// @lc code=start
 auto chmax(auto &a, auto b) { return (b > a and (a = b, true)); }
 
 class Solution {
@@ -41,4 +36,3 @@ class Solution {
         return res;
     }
 };
-// @lc code=end

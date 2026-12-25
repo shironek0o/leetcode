@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=198 lang=cpp
-//
-// [198] House Robber
-
-// @lc code=start
 class Solution {
    public:
     int rob(vector<int> &nums) {
@@ -23,4 +18,3 @@ class Solution {
         return std::max(dp[n - 1][0], dp[n - 1][1]);
     }
 };
-// @lc code=end

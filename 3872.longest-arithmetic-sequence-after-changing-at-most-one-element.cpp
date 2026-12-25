@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=3872 lang=cpp
-//
-// [3872] Longest Arithmetic Sequence After Changing At Most One Element
-
-// @lc code=start
 class Solution {
    public:
     int longestArithmetic(vector<int> &nums) {
@@ -51,4 +46,3 @@ class Solution {
         return res;
     }
 };
-// @lc code=end

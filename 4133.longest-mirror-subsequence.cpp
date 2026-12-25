@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=4133 lang=cpp
-//
-// [4133] Longest Mirror Subsequence
-
-// @lc code=start
 class Solution {
    public:
     int longestMirrorSubsequence(vector<int> &nums) {
@@ -43,4 +38,3 @@ class Solution {
         return res;
     }
 };
-// @lc code=end

@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=1357 lang=cpp
-//
-// [1357] Apply Discount Every n Orders
-
-// @lc code=start
 class Cashier {
    public:
     Cashier(int n, int discount, vector<int> &products, vector<int> &prices) {
@@ -44,4 +39,3 @@ class Cashier {
  * Cashier* obj = new Cashier(n, discount, products, prices);
  * double param_1 = obj->getBill(product,amount);
  */
-// @lc code=end

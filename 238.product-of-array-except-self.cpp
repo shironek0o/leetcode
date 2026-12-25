@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=238 lang=cpp
-//
-// [238] Product of Array Except Self
-
-// @lc code=start
 using i64 = long long;
 
 class Solution {
@@ -36,4 +31,3 @@ class Solution {
         return res;
     }
 };
-// @lc code=end

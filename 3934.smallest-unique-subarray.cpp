@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=3934 lang=cpp
-//
-// [3934] Smallest Unique Subarray
-
-// @lc code=start
 using i64 = long long;
 using u64 = unsigned long long;
 
@@ -70,4 +65,3 @@ class Solution {
         return hi;
     }
 };
-// @lc code=end

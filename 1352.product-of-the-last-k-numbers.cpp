@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=1352 lang=cpp
-//
-// [1352] Product of the Last K Numbers
-
-// @lc code=start
 using i64 = long long;
 
 class ProductOfNumbers {
@@ -42,4 +37,3 @@ class ProductOfNumbers {
  * obj->add(num);
  * int param_2 = obj->getProduct(k);
  */
-// @lc code=end

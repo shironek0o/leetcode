@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=4134 lang=cpp
-//
-// [4134] K-Step Array Simulation
-
-// @lc code=start
 class Solution {
    public:
     vector<int> simulateArray(vector<int> &nums, int k) {
@@ -27,4 +22,3 @@ class Solution {
         return nums;
     }
 };
-// @lc code=end

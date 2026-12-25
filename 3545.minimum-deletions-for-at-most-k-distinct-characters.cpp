@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=3545 lang=cpp
-//
-// [3545] Minimum Deletions for At Most K Distinct Characters
-
-// @lc code=start
 class Solution {
    public:
     int minDeletion(string s, int k) {
@@ -29,4 +24,3 @@ class Solution {
         return res;
     }
 };
-// @lc code=end

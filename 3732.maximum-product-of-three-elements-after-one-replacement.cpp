@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=3732 lang=cpp
-//
-// [3732] Maximum Product of Three Elements After One Replacement
-
-// @lc code=start
 using i64 = long long;
 
 class Solution {
@@ -28,4 +23,3 @@ class Solution {
         return res;
     }
 };
-// @lc code=end

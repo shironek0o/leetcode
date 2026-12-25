@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=4141 lang=cpp
-//
-// [4141] Longest Subsequence With Prime Differences II
-
-// @lc code=start
 constexpr int M = 10000001;
 bool is_prime[M] {};
 
@@ -38,4 +33,3 @@ class Solution {
         return ranges::max(dp);
     }
 };
-// @lc code=end

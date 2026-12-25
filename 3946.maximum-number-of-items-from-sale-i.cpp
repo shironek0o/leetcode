@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=3946 lang=cpp
-//
-// [3946] Maximum Number of Items From Sale I
-
-// @lc code=start
 auto chmax(auto &a, auto b) { return (b > a and (a = b, true)); }
 
 class Solution {
@@ -42,4 +37,3 @@ class Solution {
         return ranges::max(dp);
     }
 };
-// @lc code=end

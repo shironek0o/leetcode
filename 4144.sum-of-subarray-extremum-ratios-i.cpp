@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=4144 lang=cpp
-//
-// [4144] Sum of Subarray Extremum Ratios I
-
-// @lc code=start
 class Solution {
    public:
     double extremumRatioSum(vector<int> &nums) {
@@ -24,4 +19,3 @@ class Solution {
         return res;
     }
 };
-// @lc code=end

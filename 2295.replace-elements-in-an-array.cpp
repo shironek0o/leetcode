@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=2295 lang=cpp
-//
-// [2295] Replace Elements in an Array
-
-// @lc code=start
 class Solution {
    public:
     vector<int> arrayChange(vector<int> &nums, vector<vector<int>> &operations) {
@@ -23,4 +18,3 @@ class Solution {
         return nums;
     }
 };
-// @lc code=end

@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=8 lang=cpp
-//
-// [8] String to Integer (atoi)
-
-// @lc code=start
 using i64 = long long;
 
 constexpr i64 inf = INT_MAX;
@@ -52,4 +47,3 @@ class Solution {
         return int(res * sign);
     }
 };
-// @lc code=end

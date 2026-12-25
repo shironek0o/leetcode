@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=2104 lang=cpp
-//
-// [2104] Sum of Subarray Ranges
-
-// @lc code=start
 using i64 = long long;
 
 class Solution {
@@ -26,4 +21,3 @@ class Solution {
         return res;
     }
 };
-// @lc code=end

@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=22 lang=cpp
-//
-// [22] Generate Parentheses
-
-// @lc code=start
 class Solution {
    public:
     vector<string> generateParenthesis(int n) {
@@ -33,4 +28,3 @@ class Solution {
         return res;
     }
 };
-// @lc code=end

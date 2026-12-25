@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=3947 lang=cpp
-//
-// [3947] Maximum Number of Items From Sale II
-
-// @lc code=start
 class Solution {
    public:
     int maximumSaleItems(vector<vector<int>> &items, int budget) {
@@ -45,4 +40,3 @@ class Solution {
         return res + budget / items[0][1];
     }
 };
-// @lc code=end

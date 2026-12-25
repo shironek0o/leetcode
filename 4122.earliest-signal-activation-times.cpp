@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=4122 lang=cpp
-//
-// [4122] Earliest Signal Activation Times
-
-// @lc code=start
 using i64 = long long;
 
 class Solution {
@@ -44,4 +39,3 @@ class Solution {
         return res;
     }
 };
-// @lc code=end

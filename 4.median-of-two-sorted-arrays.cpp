@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=4 lang=cpp
-//
-// [4] Median of Two Sorted Arrays
-
-// @lc code=start
 constexpr int inf = 2E9;
 
 class Solution {
@@ -41,4 +36,3 @@ class Solution {
         return (std::max(A, C) + std::min(B, D)) / 2.0;
     }
 };
-// @lc code=end

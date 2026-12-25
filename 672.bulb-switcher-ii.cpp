@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=672 lang=cpp
-//
-// [672] Bulb Switcher II
-
-// @lc code=start
 constexpr int odd = 1 + (1 << 2);
 constexpr int even = (1 << 1) + (1 << 3);
 constexpr int three = 1 + (1 << 3);
@@ -49,4 +44,3 @@ class Solution {
         return std::reduce(vis[presses].begin(), vis[presses].end(), 0);
     }
 };
-// @lc code=end

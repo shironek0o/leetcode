@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=3884 lang=cpp
-//
-// [3884] First Matching Character From Both Ends
-
-// @lc code=start
 class Solution {
    public:
     int firstMatchingIndex(string s) {
@@ -18,4 +13,3 @@ class Solution {
         return -1;
     }
 };
-// @lc code=end

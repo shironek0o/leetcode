@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=1992 lang=cpp
-//
-// [1992] Find All Groups of Farmland
-
-// @lc code=start
 class Solution {
    public:
     vector<vector<int>> findFarmland(vector<vector<int>> &land) {
@@ -31,4 +26,3 @@ class Solution {
         return res;
     }
 };
-// @lc code=end

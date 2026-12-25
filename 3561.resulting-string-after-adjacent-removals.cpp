@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=3561 lang=cpp
-//
-// [3561] Resulting String After Adjacent Removals
-
-// @lc code=start
 class Solution {
    public:
     string resultingString(string s) {
@@ -30,4 +25,3 @@ class Solution {
         return stk;
     }
 };
-// @lc code=end

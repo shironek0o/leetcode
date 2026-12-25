@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=4127 lang=cpp
-//
-// [4127] Maximum Billboard Revenue
-
-// @lc code=start
 using i64 = long long;
 
 class Solution {
@@ -34,4 +29,3 @@ class Solution {
         return res;
     }
 };
-// @lc code=end

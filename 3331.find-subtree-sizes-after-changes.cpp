@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=3331 lang=cpp
-//
-// [3331] Find Subtree Sizes After Changes
-
-// @lc code=start
 class Solution {
    public:
     vector<int> findSubtreeSizes(vector<int> &parent, string s) {
@@ -49,4 +44,3 @@ class Solution {
         return answer;
     }
 };
-// @lc code=end

@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=4125 lang=cpp
-//
-// [4125] Find the Mirror Exception
-
-// @lc code=start
 class Solution {
    public:
     int findMirrorException(vector<int> &nums) {
@@ -24,4 +19,3 @@ class Solution {
         return -1;
     }
 };
-// @lc code=end

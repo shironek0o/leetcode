@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=50 lang=cpp
-//
-// [50] Pow(x, n)
-
-// @lc code=start
 using i64 = long long;
 
 class Solution {
@@ -28,4 +23,3 @@ class Solution {
         return res;
     }
 };
-// @lc code=end

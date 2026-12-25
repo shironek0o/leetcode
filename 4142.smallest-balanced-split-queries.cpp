@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=4142 lang=cpp
-//
-// [4142] Smallest Balanced Split Queries
-
-// @lc code=start
 class Solution {
    public:
     vector<int> balancedSplits(string s, vector<string> &queries) {
@@ -45,4 +40,3 @@ class Solution {
         return res;
     }
 };
-// @lc code=end

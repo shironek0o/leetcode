@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=2262 lang=cpp
-//
-// [2262] Total Appeal of A String
-
-// @lc code=start
 using i64 = long long;
 
 class Solution {
@@ -25,4 +20,3 @@ class Solution {
         return res;
     }
 };
-// @lc code=end

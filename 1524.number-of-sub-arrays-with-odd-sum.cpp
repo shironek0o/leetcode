@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=1524 lang=cpp
-//
-// [1524] Number of Sub-arrays With Odd Sum
-
-// @lc code=start
 using i64 = long long;
 
 constexpr int mod = 1E9 + 7;
@@ -39,4 +34,3 @@ class Solution {
         return res;
     }
 };
-// @lc code=end

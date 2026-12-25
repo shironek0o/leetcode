@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=4146 lang=cpp
-//
-// [4146] Maximum Score With Switching and Decay Penalties I
-
-// @lc code=start
 using i64 = long long;
 
 auto chmax(auto &a, auto b) { return (b > a and (a = b, true)); }
@@ -52,4 +47,3 @@ class Solution {
         return res;
     }
 };
-// @lc code=end

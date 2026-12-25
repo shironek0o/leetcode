@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=4136 lang=cpp
-//
-// [4136] Minimum Operations to Make Array Palindromic
-
-// @lc code=start
 class Solution {
    public:
     int minOperations(vector<int> &nums) {
@@ -35,4 +30,3 @@ class Solution {
         return res;
     }
 };
-// @lc code=end

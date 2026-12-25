@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=4120 lang=cpp
-//
-// [4120] Count Dominant Elements
-
-// @lc code=start
 class Solution {
    public:
     int countDominantElements(vector<int> &nums) {
@@ -26,4 +21,3 @@ class Solution {
         return res;
     }
 };
-// @lc code=end

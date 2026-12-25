@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=3983 lang=cpp
-//
-// [3983] Subsequence After One Replacement
-
-// @lc code=start
 class Solution {
    public:
     bool canMakeSubsequence(string s, string t) {
@@ -40,4 +35,3 @@ class Solution {
         return false;
     }
 };
-// @lc code=end

@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=4137 lang=cpp
-//
-// [4137] Sort Array Using Prefix Reversals II
-
-// @lc code=start
 auto chmin(auto &a, auto b) { return (b < a and (a = b, true)); }
 
 class Solution {
@@ -50,4 +45,3 @@ class Solution {
         return -1;
     }
 };
-// @lc code=end

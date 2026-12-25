@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=3500 lang=cpp
-//
-// [3500] Minimum Cost to Divide Array Into Subarrays
-
-// @lc code=start
 using i64 = long long;
 
 auto chmin(auto &a, auto b) { return (b < a and (a = b, true)); }
@@ -47,4 +42,3 @@ class Solution {
 // dp[i][x]: prefix to i smallest cost with divided array into x subarrays
 // dp[i][x] = for j < i: min(dp[j][x - 1] + pre[i] * (cost_pre[i] - cost_pre[j])
 //                                        + (k * x) * (cost_pre[i] - cost_pre[j]))
-// @lc code=end

@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=4123 lang=cpp
-//
-// [4123] Minimum Cost to Delete Array
-
-// @lc code=start
 using i64 = long long;
 
 class Solution {
@@ -32,4 +27,3 @@ class Solution {
         return res;
     }
 };
-// @lc code=end

@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=4135 lang=cpp
-//
-// [4135] Minimum Steps to Target Cell
-
-// @lc code=start
 constexpr int dir[4][2] = {{-1, 0}, {0, 1}, {1, 0}, {0, -1}};
 
 class Solution {
@@ -54,4 +49,3 @@ class Solution {
         return -1;
     }
 };
-// @lc code=end

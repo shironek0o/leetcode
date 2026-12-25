@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=2243 lang=cpp
-//
-// [2243] Calculate Digit Sum of a String
-
-// @lc code=start
 class Solution {
    public:
     string digitSum(string s, int k) {
@@ -25,4 +20,3 @@ class Solution {
         return s;
     }
 };
-// @lc code=end

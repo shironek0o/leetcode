@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=2914 lang=cpp
-//
-// [2914] Minimum Number of Changes to Make Binary String Beautiful
-
-// @lc code=start
 class Solution {
    public:
     int minChanges(string s) {
@@ -16,4 +11,3 @@ class Solution {
         return res;
     }
 };
-// @lc code=end

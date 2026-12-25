@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=4126 lang=cpp
-//
-// [4126] Count Valid K-Distance Strings
-
-// @lc code=start
 using i64 = long long;
 
 constexpr int mod = 1E9 + 7;
@@ -26,4 +21,3 @@ class Solution {
         return power(26, k) * power(25, n - k) % mod;
     }
 };
-// @lc code=end

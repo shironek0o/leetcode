@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=4116 lang=cpp
-//
-// [4116] Assign Umbrella on Rainy Days
-
-// @lc code=start
 class Solution {
    public:
     vector<string> assignUmbrella(vector<int> &rain) {
@@ -39,4 +34,3 @@ class Solution {
         return res;
     }
 };
-// @lc code=end

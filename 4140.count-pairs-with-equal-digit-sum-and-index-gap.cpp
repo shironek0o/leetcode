@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=4140 lang=cpp
-//
-// [4140] Count Pairs With Equal Digit Sum and Index Gap
-
-// @lc code=start
 using i64 = long long;
 
 class Solution {
@@ -31,4 +26,3 @@ class Solution {
         return res;
     }
 };
-// @lc code=end

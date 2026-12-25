@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=2567 lang=cpp
-//
-// [2567] Minimum Score by Changing Two Elements
-
-// @lc code=start
 class Solution {
    public:
     int minimizeSum(vector<int> &nums) {
@@ -18,4 +13,3 @@ class Solution {
 };
 
 // 8 28 42 58 75
-// @lc code=end

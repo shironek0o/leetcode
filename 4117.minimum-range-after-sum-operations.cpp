@@ -1,11 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// @lc app=leetcode id=4117 lang=cpp
-//
-// [4117] Minimum Range After Sum Operations
-
-// @lc code=start
 class Solution {
    public:
     int minRange(int a, int b, int c) {
@@ -19,4 +14,3 @@ class Solution {
         return vec[2] - vec[0];
     }
 };
-// @lc code=end
