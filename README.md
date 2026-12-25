@@ -2,7 +2,7 @@
 
 <!-- LEETCODE-STATS:START -->
 
-**Solve Problem: 93**
+**Solve Problem: 94**
 
 ### By topic
 
@@ -13,16 +13,17 @@
 | String | 13 |
 | Dynamic Programming | 12 |
 | Hash Table | 9 |
+| Math | 7 |
 | Simulation | 7 |
-| Math | 6 |
 | Sorting | 6 |
 | Strings | 6 |
 | Greedy | 5 |
+| Depth-First Search | 4 |
 | Two Pointers | 4 |
 | Union-Find | 4 |
 | Backtracking | 3 |
 | Binary Search | 3 |
-| Depth-First Search | 3 |
+| Breadth-First Search | 3 |
 | Matrix | 3 |
 | Prefix Sum | 3 |
 | Recursion | 3 |
@@ -30,13 +31,13 @@
 | Stack | 3 |
 | Algorithm X | 2 |
 | Arrays | 2 |
-| Breadth-First Search | 2 |
 | Counting | 2 |
 | Graph Theory | 2 |
 | Graph Traversal | 2 |
 | Monotonic Stack | 2 |
 | Prefix & Suffix Aggregates | 2 |
 | Sets & Maps | 2 |
+| Bit Manipulation | 1 |
 | Brainteaser | 1 |
 | Bucket Sort | 1 |
 | Data Structure Design | 1 |
@@ -89,6 +90,7 @@
 | 319 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | Brainteaser, Math | [Code](./319.bulb-switcher.cpp) |
 | 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Array, Bucket Sort, Counting, Divide and Conquer, Hash Table, Heap (Priority Queue), Quickselect, Sorting | [Code](./347.top-k-frequent-elements.cpp) |
 | 647 | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | Sliding Window & Two Pointers | [Code](./647.palindromic-substrings.cpp) |
+| 672 | [Bulb Switcher Ii](https://leetcode.com/problems/bulb-switcher-ii/) | Bit Manipulation, Breadth-First Search, Depth-First Search, Math | [Code](./672.bulb-switcher-ii.cpp) |
 | 735 | [Asteroid Collision](https://leetcode.com/problems/asteroid-collision/) | Array, Simulation, Stack | [Code](./735.asteroid-collision.cpp) |
 | 981 | [Time Based Key Value Store](https://leetcode.com/problems/time-based-key-value-store/) | Binary Search | [Code](./981.time-based-key-value-store.cpp) |
 | 994 | [Rotting Oranges](https://leetcode.com/problems/rotting-oranges/) | Graph Traversal | [Code](./994.rotting-oranges.cpp) |

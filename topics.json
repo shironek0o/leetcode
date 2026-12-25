@@ -222,5 +222,11 @@
     "319": [
         "Brainteaser",
         "Math"
+    ],
+    "672": [
+        "Bit Manipulation",
+        "Breadth-First Search",
+        "Depth-First Search",
+        "Math"
     ]
 }
