@@ -228,5 +228,16 @@
         "Breadth-First Search",
         "Depth-First Search",
         "Math"
+    ],
+    "3842": [
+        "Array",
+        "Hash Table",
+        "Simulation",
+        "Sorting"
+    ],
+    "3894": [
+        "Math",
+        "Simulation",
+        "String"
     ]
 }

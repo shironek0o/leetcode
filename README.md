@@ -2,20 +2,20 @@
 
 <!-- LEETCODE-STATS:START -->
 
-**Solve Problem: 94**
+**Solve Problem: 96**
 
 ### By topic
 
 | Topic | Problems |
 | --- | ---: |
-| Array | 21 |
+| Array | 22 |
+| String | 14 |
 | Uncategorized | 14 |
-| String | 13 |
 | Dynamic Programming | 12 |
-| Hash Table | 9 |
-| Math | 7 |
-| Simulation | 7 |
-| Sorting | 6 |
+| Hash Table | 10 |
+| Simulation | 9 |
+| Math | 8 |
+| Sorting | 7 |
 | Strings | 6 |
 | Greedy | 5 |
 | Depth-First Search | 4 |
@@ -126,8 +126,10 @@
 | 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Simulation, Stack, String | [Code](./3561.resulting-string-after-adjacent-removals.cpp) |
 | 3732 | [Maximum Product Of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | Array, Greedy, Math, Sorting | [Code](./3732.maximum-product-of-three-elements-after-one-replacement.cpp) |
 | 3738 | [Longest Non Decreasing Subarray After Replacing At Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Array, Dynamic Programming | [Code](./3738.longest-non-decreasing-subarray-after-replacing-at-most-one-element.cpp) |
+| 3842 | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | Array, Hash Table, Simulation, Sorting | [Code](./3842.toggle-light-bulbs.cpp) |
 | 3872 | [Longest Arithmetic Sequence After Changing At Most One Element](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) | Array, Enumeration | [Code](./3872.longest-arithmetic-sequence-after-changing-at-most-one-element.cpp) |
 | 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | String, Two Pointers | [Code](./3884.first-matching-character-from-both-ends.cpp) |
+| 3894 | [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | Math, Simulation, String | [Code](./3894.traffic-signal-color.cpp) |
 | 3934 | [Smallest Unique Subarray](https://leetcode.com/problems/smallest-unique-subarray/) | Binary Search | [Code](./3934.smallest-unique-subarray.cpp) |
 | 3946 | [Maximum Number Of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | Dynamic Programming | [Code](./3946.maximum-number-of-items-from-sale-i.cpp) |
 | 3947 | [Maximum Number Of Items From Sale Ii](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | Greedy | [Code](./3947.maximum-number-of-items-from-sale-ii.cpp) |
