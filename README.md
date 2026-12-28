@@ -2,13 +2,13 @@
 
 <!-- LEETCODE-STATS:START -->
 
-**Solve Problem: 96**
+**Solve Problem: 97**
 
 ### By topic
 
 | Topic | Problems |
 | --- | ---: |
-| Array | 22 |
+| Array | 23 |
 | String | 14 |
 | Uncategorized | 14 |
 | Dynamic Programming | 12 |
@@ -19,13 +19,13 @@
 | Strings | 6 |
 | Greedy | 5 |
 | Depth-First Search | 4 |
+| Prefix Sum | 4 |
 | Two Pointers | 4 |
 | Union-Find | 4 |
 | Backtracking | 3 |
 | Binary Search | 3 |
 | Breadth-First Search | 3 |
 | Matrix | 3 |
-| Prefix Sum | 3 |
 | Recursion | 3 |
 | Sliding Window & Two Pointers | 3 |
 | Stack | 3 |
@@ -133,6 +133,7 @@
 | 3934 | [Smallest Unique Subarray](https://leetcode.com/problems/smallest-unique-subarray/) | Binary Search | [Code](./3934.smallest-unique-subarray.cpp) |
 | 3946 | [Maximum Number Of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | Dynamic Programming | [Code](./3946.maximum-number-of-items-from-sale-i.cpp) |
 | 3947 | [Maximum Number Of Items From Sale Ii](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | Greedy | [Code](./3947.maximum-number-of-items-from-sale-ii.cpp) |
+| 3964 | [Minimum Lights To Illuminate A Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | Array, Prefix Sum | [Code](./3964.minimum-lights-to-illuminate-a-road.cpp) |
 | 3983 | [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | String, Two Pointers | [Code](./3983.subsequence-after-one-replacement.cpp) |
 | 4116 | [Assign Umbrella On Rainy Days](https://leetcode.com/problems/assign-umbrella-on-rainy-days/) | Simulation | [Code](./4116.assign-umbrella-on-rainy-days.cpp) |
 | 4117 | [Minimum Range After Sum Operations](https://leetcode.com/problems/minimum-range-after-sum-operations/) | Math | [Code](./4117.minimum-range-after-sum-operations.cpp) |

@@ -239,5 +239,9 @@
         "Math",
         "Simulation",
         "String"
+    ],
+    "3964": [
+        "Array",
+        "Prefix Sum"
     ]
 }
