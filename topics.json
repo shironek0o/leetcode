@@ -243,5 +243,13 @@
     "3964": [
         "Array",
         "Prefix Sum"
+    ],
+    "3530": [
+        "Array",
+        "Bit Manipulation",
+        "Bitmask",
+        "Dynamic Programming",
+        "Graph Theory",
+        "Topological Sort"
     ]
 }

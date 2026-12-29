@@ -2,16 +2,16 @@
 
 <!-- LEETCODE-STATS:START -->
 
-**Solve Problem: 97**
+**Solve Problem: 98**
 
 ### By topic
 
 | Topic | Problems |
 | --- | ---: |
-| Array | 23 |
+| Array | 24 |
 | String | 14 |
 | Uncategorized | 14 |
-| Dynamic Programming | 12 |
+| Dynamic Programming | 13 |
 | Hash Table | 10 |
 | Simulation | 9 |
 | Math | 8 |
@@ -25,19 +25,21 @@
 | Backtracking | 3 |
 | Binary Search | 3 |
 | Breadth-First Search | 3 |
+| Graph Theory | 3 |
 | Matrix | 3 |
 | Recursion | 3 |
 | Sliding Window & Two Pointers | 3 |
 | Stack | 3 |
 | Algorithm X | 2 |
 | Arrays | 2 |
+| Bit Manipulation | 2 |
 | Counting | 2 |
-| Graph Theory | 2 |
 | Graph Traversal | 2 |
 | Monotonic Stack | 2 |
 | Prefix & Suffix Aggregates | 2 |
 | Sets & Maps | 2 |
-| Bit Manipulation | 1 |
+| Topological Sort | 2 |
+| Bitmask | 1 |
 | Brainteaser | 1 |
 | Bucket Sort | 1 |
 | Data Structure Design | 1 |
@@ -54,7 +56,6 @@
 | Quickselect | 1 |
 | Semi-Eulerian Graph | 1 |
 | String Matching | 1 |
-| Topological Sort | 1 |
 | Tree Traversal | 1 |
 | Trie | 1 |
 
@@ -122,6 +123,7 @@
 | 3364 | [Minimum Positive Sum Subarray](https://leetcode.com/problems/minimum-positive-sum-subarray/) | Sliding Window & Two Pointers | [Code](./3364.minimum-positive-sum-subarray.cpp) |
 | 3411 | [Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | Sliding Window & Two Pointers | [Code](./3411.maximum-subarray-with-equal-products.cpp) |
 | 3500 | [Minimum Cost To Divide Array Into Subarrays](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/) | Array, Dynamic Programming, Li Chao Tree, Prefix Sum | [Code](./3500.minimum-cost-to-divide-array-into-subarrays.cpp) |
+| 3530 | [Maximum Profit From Valid Topological Order In Dag](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) | Array, Bit Manipulation, Bitmask, Dynamic Programming, Graph Theory, Topological Sort | [Code](./3530.maximum-profit-from-valid-topological-order-in-dag.cpp) |
 | 3545 | [Minimum Deletions For At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Counting, Greedy, Hash Table, Sorting, String | [Code](./3545.minimum-deletions-for-at-most-k-distinct-characters.cpp) |
 | 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Simulation, Stack, String | [Code](./3561.resulting-string-after-adjacent-removals.cpp) |
 | 3732 | [Maximum Product Of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | Array, Greedy, Math, Sorting | [Code](./3732.maximum-product-of-three-elements-after-one-replacement.cpp) |
