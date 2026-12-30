@@ -11,15 +11,8 @@ class Solution {
             freq[s]++;
         }
 
-        std::unordered_set<std::string> S;
-        for (auto &[s, cnt] : freq) {
-            if (cnt == 1) {
-                S.emplace(s);
-            }
-        }
-
         for (int i = 0; i < n; i++) {
-            if (S.contains(arr[i])) {
+            if (freq[arr[i]] == 1) {
                 k--;
             }
             if (k == 0) {
