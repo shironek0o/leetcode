@@ -251,5 +251,11 @@
         "Dynamic Programming",
         "Graph Theory",
         "Topological Sort"
+    ],
+    "2053": [
+        "Array",
+        "Counting",
+        "Hash Table",
+        "String"
     ]
 }

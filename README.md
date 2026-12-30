@@ -2,17 +2,17 @@
 
 <!-- LEETCODE-STATS:START -->
 
-**Solve Problem: 98**
+**Solve Problem: 99**
 
 ### By topic
 
 | Topic | Problems |
 | --- | ---: |
-| Array | 24 |
-| String | 14 |
+| Array | 25 |
+| String | 15 |
 | Uncategorized | 14 |
 | Dynamic Programming | 13 |
-| Hash Table | 10 |
+| Hash Table | 11 |
 | Simulation | 9 |
 | Math | 8 |
 | Sorting | 7 |
@@ -25,6 +25,7 @@
 | Backtracking | 3 |
 | Binary Search | 3 |
 | Breadth-First Search | 3 |
+| Counting | 3 |
 | Graph Theory | 3 |
 | Matrix | 3 |
 | Recursion | 3 |
@@ -33,7 +34,6 @@
 | Algorithm X | 2 |
 | Arrays | 2 |
 | Bit Manipulation | 2 |
-| Counting | 2 |
 | Graph Traversal | 2 |
 | Monotonic Stack | 2 |
 | Prefix & Suffix Aggregates | 2 |
@@ -103,6 +103,7 @@
 | 1844 | [Replace All Digits With Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | String | [Code](./1844.replace-all-digits-with-characters.cpp) |
 | 1961 | [Check If String Is A Prefix Of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Array, String, Two Pointers | [Code](./1961.check-if-string-is-a-prefix-of-array.cpp) |
 | 1992 | [Find All Groups Of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | Array, Breadth-First Search, Depth-First Search, Matrix | [Code](./1992.find-all-groups-of-farmland.cpp) |
+| 2053 | [Kth Distinct String In An Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Array, Counting, Hash Table, String | [Code](./2053.kth-distinct-string-in-an-array.cpp) |
 | 2076 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | Union-Find | [Code](./2076.process-restricted-friend-requests.cpp) |
 | 2086 | [Minimum Number Of Food Buckets To Feed The Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Dynamic Programming, Greedy, String | [Code](./2086.minimum-number-of-food-buckets-to-feed-the-hamsters.cpp) |
 | 2088 | [Count Fertile Pyramids In A Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | Array, Dynamic Programming, Matrix | [Code](./2088.count-fertile-pyramids-in-a-land.cpp) |
