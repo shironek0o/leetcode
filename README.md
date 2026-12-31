@@ -2,7 +2,7 @@
 
 <!-- LEETCODE-STATS:START -->
 
-**Solve Problem: 99**
+**Solve Problem: 100**
 
 ### By topic
 
@@ -19,6 +19,7 @@
 | Strings | 6 |
 | Greedy | 5 |
 | Depth-First Search | 4 |
+| Graph Theory | 4 |
 | Prefix Sum | 4 |
 | Two Pointers | 4 |
 | Union-Find | 4 |
@@ -26,7 +27,6 @@
 | Binary Search | 3 |
 | Breadth-First Search | 3 |
 | Counting | 3 |
-| Graph Theory | 3 |
 | Matrix | 3 |
 | Recursion | 3 |
 | Sliding Window & Two Pointers | 3 |
@@ -100,6 +100,7 @@
 | 1352 | [Product Of The Last K Numbers](https://leetcode.com/problems/product-of-the-last-k-numbers/) | Prefix & Suffix Aggregates | [Code](./1352.product-of-the-last-k-numbers.cpp) |
 | 1357 | [Apply Discount Every N Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | Simulation | [Code](./1357.apply-discount-every-n-orders.cpp) |
 | 1524 | [Number Of Sub Arrays With Odd Sum](https://leetcode.com/problems/number-of-sub-arrays-with-odd-sum/) | Dynamic Programming | [Code](./1524.number-of-sub-arrays-with-odd-sum.cpp) |
+| 1791 | [Find Center Of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | Graph Theory | [Code](./1791.find-center-of-star-graph.cpp) |
 | 1844 | [Replace All Digits With Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | String | [Code](./1844.replace-all-digits-with-characters.cpp) |
 | 1961 | [Check If String Is A Prefix Of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Array, String, Two Pointers | [Code](./1961.check-if-string-is-a-prefix-of-array.cpp) |
 | 1992 | [Find All Groups Of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | Array, Breadth-First Search, Depth-First Search, Matrix | [Code](./1992.find-all-groups-of-farmland.cpp) |
