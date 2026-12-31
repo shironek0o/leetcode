@@ -260,5 +260,30 @@
     ],
     "1791": [
         "Graph Theory"
+    ],
+    "11": [
+        "Array",
+        "Greedy",
+        "Two Pointers"
+    ],
+    "12": [
+        "Hash Table",
+        "Math",
+        "String"
+    ],
+    "15": [
+        "Array",
+        "Sorting",
+        "Two Pointers"
+    ],
+    "16": [
+        "Array",
+        "Sorting",
+        "Two Pointers"
+    ],
+    "17": [
+        "Backtracking",
+        "Hash Table",
+        "String"
     ]
 }
