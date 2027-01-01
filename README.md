@@ -2,60 +2,65 @@
 
 <!-- LEETCODE-STATS:START -->
 
-**Solve Problem: 105**
+**Solve Problem: 113**
 
 ### By topic
 
 | Topic | Problems |
 | --- | ---: |
-| Array | 28 |
-| String | 17 |
+| Array | 29 |
+| String | 20 |
+| Hash Table | 15 |
 | Uncategorized | 14 |
 | Dynamic Programming | 13 |
-| Hash Table | 13 |
+| Sorting | 10 |
 | Math | 9 |
 | Simulation | 9 |
-| Sorting | 9 |
 | Two Pointers | 7 |
+| Depth-First Search | 6 |
 | Greedy | 6 |
 | Strings | 6 |
+| Prefix Sum | 5 |
+| Stack | 5 |
 | Backtracking | 4 |
-| Depth-First Search | 4 |
+| Binary Search | 4 |
 | Graph Theory | 4 |
-| Prefix Sum | 4 |
 | Union-Find | 4 |
-| Binary Search | 3 |
+| Bit Manipulation | 3 |
 | Breadth-First Search | 3 |
 | Counting | 3 |
+| Divide and Conquer | 3 |
 | Matrix | 3 |
 | Recursion | 3 |
 | Sliding Window & Two Pointers | 3 |
-| Stack | 3 |
 | Algorithm X | 2 |
 | Arrays | 2 |
-| Bit Manipulation | 2 |
 | Graph Traversal | 2 |
+| Heap (Priority Queue) | 2 |
+| Linked List | 2 |
 | Monotonic Stack | 2 |
 | Prefix & Suffix Aggregates | 2 |
 | Sets & Maps | 2 |
 | Topological Sort | 2 |
+| Tree | 2 |
+| Binary Tree | 1 |
 | Bitmask | 1 |
 | Brainteaser | 1 |
 | Bucket Sort | 1 |
 | Data Structure Design | 1 |
 | Directed Acyclic Graph | 1 |
-| Divide and Conquer | 1 |
 | Enumeration | 1 |
 | Eulerian Circuit | 1 |
 | Eulerian Path | 1 |
 | Fenwick Tree | 1 |
-| Heap (Priority Queue) | 1 |
+| Interactive | 1 |
 | Intervals | 1 |
 | Li Chao Tree | 1 |
-| Linked List | 1 |
+| Merge Sort | 1 |
 | Quickselect | 1 |
 | Semi-Eulerian Graph | 1 |
 | String Matching | 1 |
+| Tournament Sort | 1 |
 | Tree Traversal | 1 |
 | Trie | 1 |
 
@@ -78,6 +83,7 @@
 | 18 | [4Sum](https://leetcode.com/problems/4sum/) | Array, Sorting, Two Pointers | [Code](./18.4sum.cpp) |
 | 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Linked List, Recursion | [Code](./21.merge-two-sorted-lists.cpp) |
 | 22 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Backtracking | [Code](./22.generate-parentheses.cpp) |
+| 23 | [Merge K Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | Divide and Conquer, Heap (Priority Queue), Linked List, Merge Sort, Tournament Sort | [Code](./23.merge-k-sorted-lists.cpp) |
 | 36 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | Array, Hash Table, Matrix | [Code](./36.valid-sudoku.cpp) |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Array, Hash Table, Sorting, String | [Code](./49.group-anagrams.cpp) |
 | 50 | [Powx N](https://leetcode.com/problems/powx-n/) | Math, Recursion | [Code](./50.powx-n.cpp) |
@@ -93,15 +99,21 @@
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Sets & Maps | [Code](./217.contains-duplicate.cpp) |
 | 238 | [Product Of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Array, Prefix Sum | [Code](./238.product-of-array-except-self.cpp) |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Strings | [Code](./242.valid-anagram.cpp) |
+| 278 | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | Binary Search, Interactive | [Code](./278.first-bad-version.cpp) |
 | 319 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | Brainteaser, Math | [Code](./319.bulb-switcher.cpp) |
 | 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Array, Bucket Sort, Counting, Divide and Conquer, Hash Table, Heap (Priority Queue), Quickselect, Sorting | [Code](./347.top-k-frequent-elements.cpp) |
+| 560 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | Array, Hash Table, Prefix Sum | [Code](./560.subarray-sum-equals-k.cpp) |
 | 647 | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | Sliding Window & Two Pointers | [Code](./647.palindromic-substrings.cpp) |
 | 672 | [Bulb Switcher Ii](https://leetcode.com/problems/bulb-switcher-ii/) | Bit Manipulation, Breadth-First Search, Depth-First Search, Math | [Code](./672.bulb-switcher-ii.cpp) |
 | 735 | [Asteroid Collision](https://leetcode.com/problems/asteroid-collision/) | Array, Simulation, Stack | [Code](./735.asteroid-collision.cpp) |
+| 761 | [Special Binary String](https://leetcode.com/problems/special-binary-string/) | Divide and Conquer, Sorting, String | [Code](./761.special-binary-string.cpp) |
 | 981 | [Time Based Key Value Store](https://leetcode.com/problems/time-based-key-value-store/) | Binary Search | [Code](./981.time-based-key-value-store.cpp) |
 | 994 | [Rotting Oranges](https://leetcode.com/problems/rotting-oranges/) | Graph Traversal | [Code](./994.rotting-oranges.cpp) |
+| 1047 | [Remove All Adjacent Duplicates In String](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/) | Stack, String | [Code](./1047.remove-all-adjacent-duplicates-in-string.cpp) |
 | 1202 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | Union-Find | [Code](./1202.smallest-string-with-swaps.cpp) |
 | 1203 | [Sort Items By Groups Respecting Dependencies](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) | Breadth-First Search, Depth-First Search, Directed Acyclic Graph, Graph Theory, Topological Sort | [Code](./1203.sort-items-by-groups-respecting-dependencies.cpp) |
+| 1209 | [Remove All Adjacent Duplicates In String Ii](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string-ii/) | Stack, String | [Code](./1209.remove-all-adjacent-duplicates-in-string-ii.cpp) |
+| 1339 | [Maximum Product Of Splitted Binary Tree](https://leetcode.com/problems/maximum-product-of-splitted-binary-tree/) | Binary Tree, Depth-First Search, Tree | [Code](./1339.maximum-product-of-splitted-binary-tree.cpp) |
 | 1352 | [Product Of The Last K Numbers](https://leetcode.com/problems/product-of-the-last-k-numbers/) | Prefix & Suffix Aggregates | [Code](./1352.product-of-the-last-k-numbers.cpp) |
 | 1357 | [Apply Discount Every N Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | Simulation | [Code](./1357.apply-discount-every-n-orders.cpp) |
 | 1524 | [Number Of Sub Arrays With Odd Sum](https://leetcode.com/problems/number-of-sub-arrays-with-odd-sum/) | Dynamic Programming | [Code](./1524.number-of-sub-arrays-with-odd-sum.cpp) |
@@ -122,6 +134,7 @@
 | 2295 | [Replace Elements In An Array](https://leetcode.com/problems/replace-elements-in-an-array/) | Array, Hash Table, Simulation | [Code](./2295.replace-elements-in-an-array.cpp) |
 | 2301 | [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | Array, Hash Table, String, String Matching | [Code](./2301.match-substring-after-replacement.cpp) |
 | 2567 | [Minimum Score By Changing Two Elements](https://leetcode.com/problems/minimum-score-by-changing-two-elements/) | Sorting | [Code](./2567.minimum-score-by-changing-two-elements.cpp) |
+| 2791 | [Count Paths That Can Form A Palindrome In A Tree](https://leetcode.com/problems/count-paths-that-can-form-a-palindrome-in-a-tree/) | Bit Manipulation, Depth-First Search, Hash Table, Tree | [Code](./2791.count-paths-that-can-form-a-palindrome-in-a-tree.cpp) |
 | 2911 | [Minimum Changes To Make K Semi Palindromes](https://leetcode.com/problems/minimum-changes-to-make-k-semi-palindromes/) | Dynamic Programming | [Code](./2911.minimum-changes-to-make-k-semi-palindromes.cpp) |
 | 2914 | [Minimum Number Of Changes To Make Binary String Beautiful](https://leetcode.com/problems/minimum-number-of-changes-to-make-binary-string-beautiful/) | Strings | [Code](./2914.minimum-number-of-changes-to-make-binary-string-beautiful.cpp) |
 | 3041 | [Maximize Consecutive Elements In An Array After Modification](https://leetcode.com/problems/maximize-consecutive-elements-in-an-array-after-modification/) | Dynamic Programming | [Code](./3041.maximize-consecutive-elements-in-an-array-after-modification.cpp) |

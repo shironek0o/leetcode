@@ -285,5 +285,45 @@
         "Backtracking",
         "Hash Table",
         "String"
+    ],
+    "23": [
+        "Divide and Conquer",
+        "Heap (Priority Queue)",
+        "Linked List",
+        "Merge Sort",
+        "Tournament Sort"
+    ],
+    "278": [
+        "Binary Search",
+        "Interactive"
+    ],
+    "560": [
+        "Array",
+        "Hash Table",
+        "Prefix Sum"
+    ],
+    "761": [
+        "Divide and Conquer",
+        "Sorting",
+        "String"
+    ],
+    "1047": [
+        "Stack",
+        "String"
+    ],
+    "1209": [
+        "Stack",
+        "String"
+    ],
+    "1339": [
+        "Binary Tree",
+        "Depth-First Search",
+        "Tree"
+    ],
+    "2791": [
+        "Bit Manipulation",
+        "Depth-First Search",
+        "Hash Table",
+        "Tree"
     ]
 }
