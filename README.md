@@ -4,7 +4,7 @@
 
 **Solve Problem: 113**
 
-### 2027-01-01
+### Latest Submissions
 
 | # | Problem | Solution |
 | ---: | --- | --- |

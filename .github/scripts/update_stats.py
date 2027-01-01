@@ -10,7 +10,7 @@ FILENAME = re.compile(r"(\d+)\.([a-z0-9]+(?:-[a-z0-9]+)*)\.cpp", re.ASCII)
 
 
 def latest_solutions():
-    """Return the newest day with solution commits and the files committed that day."""
+    """Return the solutions committed on the newest day that has any."""
     log = subprocess.run(
         [
             "git",
@@ -37,10 +37,7 @@ def latest_solutions():
         elif (match := FILENAME.fullmatch(line)) and (ROOT / line).is_file():
             days.setdefault(day, {})[int(match.group(1))] = (match.group(2), line)
 
-    if not days:
-        return None, {}
-    latest = max(days)
-    return latest, days[latest]
+    return days[max(days)] if days else {}
 
 
 def main():
@@ -51,11 +48,11 @@ def main():
             solved.add(int(match.group(1)))
 
     lines = [f"**Solve Problem: {len(solved)}**"]
-    day, latest = latest_solutions()
+    latest = latest_solutions()
     if latest:
         lines += [
             "",
-            f"### {day}",
+            "### Latest Submissions",
             "",
             "| # | Problem | Solution |",
             "| ---: | --- | --- |",
